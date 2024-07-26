@@ -1,4 +1,5 @@
 
+
 # Konfigurasi Netplan di Ubuntu Server
 
 ### Tujuan
@@ -38,6 +39,10 @@ Mengatasi peringatan tentang `gateway4` yang sudah tidak direkomendasikan dan me
            routes:
              - to: default
                via: 192.168.100.1
+           nameservers:
+             addresses:
+               - 8.8.8.8
+               - 8.8.4.4
      ```
 
 3. **Simpan Perubahan dan Terapkan Konfigurasi**:
