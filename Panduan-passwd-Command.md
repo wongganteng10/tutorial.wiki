@@ -81,4 +81,32 @@ passwd [opsi] [LOGIN]
    passwd -u nama_pengguna
    ```
 
-Jika Anda memerlukan penjelasan lebih lanjut atau contoh tambahan, jangan ragu untuk bertanya!
+6. **Tampilkan status kata sandi untuk semua akun:**
+   ```bash
+   passwd -a
+   ```
+
+7. **Hapus kata sandi untuk akun tertentu (tanpa kata sandi diperlukan untuk login):**
+   ```bash
+   passwd -d nama_pengguna
+   ```
+
+8. **Tetapkan kata sandi menjadi tidak aktif 30 hari setelah kadaluarsa:**
+   ```bash
+   passwd -i 30 nama_pengguna
+   ```
+
+9. **Kunci kata sandi dan buat akun tidak dapat login menggunakan kata sandi:**
+   ```bash
+   passwd -l nama_pengguna
+   ```
+
+10. **Tetapkan peringatan 10 hari sebelum kata sandi kadaluarsa:**
+   ```bash
+   passwd -w 10 nama_pengguna
+   ```
+
+11. **Ubah direktori root untuk operasi ini dan tetapkan kata sandi baru:**
+   ```bash
+   passwd -R /home/chroot nama_pengguna
+   ```
