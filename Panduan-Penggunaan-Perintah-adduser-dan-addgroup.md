@@ -110,3 +110,94 @@ adduser johndoe developers
 ---
 
 Gunakan panduan ini untuk menambahkan pengguna dan grup sesuai kebutuhan Anda di sistem Ubuntu.
+
+
+***
+***
+***
+
+Berikut adalah dokumentasi tentang penggunaan perintah `gpasswd` dalam bahasa Indonesia:
+
+## Dokumentasi Perintah `gpasswd`
+
+Perintah `gpasswd` digunakan untuk mengelola grup dan anggota grup di sistem Unix-like. Berikut adalah sintaks lengkap dan penjelasan setiap opsi dari perintah `gpasswd`.
+
+### Sintaks
+
+```
+gpasswd [opsi] GRUP
+```
+
+### Opsi
+
+- `-a, --add USER`  
+  Menambahkan pengguna (`USER`) ke dalam grup (`GRUP`).
+
+- `-d, --delete USER`  
+  Menghapus pengguna (`USER`) dari grup (`GRUP`).
+
+- `-h, --help`  
+  Menampilkan pesan bantuan dan keluar.
+
+- `-Q, --root CHROOT_DIR`  
+  Menentukan direktori untuk melakukan chroot ke dalamnya.
+
+- `-r, --remove-password`  
+  Menghapus kata sandi dari grup (`GRUP`).
+
+- `-R, --restrict`  
+  Membatasi akses ke grup (`GRUP`) hanya untuk anggotanya.
+
+- `-M, --members USER,...`  
+  Menetapkan daftar anggota dari grup (`GRUP`). Anda dapat menentukan beberapa pengguna yang dipisahkan oleh koma.
+
+- `--extrausers`  
+  Menggunakan database pengguna tambahan.
+
+- `-A, --administrators ADMIN,...`  
+  Menetapkan daftar administrator untuk grup (`GRUP`). Anda dapat menentukan beberapa administrator yang dipisahkan oleh koma.
+
+### Catatan
+
+- Kecuali opsi `-A` dan `-M`, opsi-opsi lain tidak dapat digabungkan.
+- Untuk mengubah anggota grup, biasanya opsi `-a` atau `-d` digunakan, tergantung apakah Anda ingin menambah atau menghapus pengguna.
+
+### Contoh Penggunaan
+
+1. **Menambahkan Pengguna ke Grup**
+   ```bash
+   sudo gpasswd -a username grupname
+   ```
+   Menambahkan pengguna `username` ke grup `grupname`.
+
+2. **Menghapus Pengguna dari Grup**
+   ```bash
+   sudo gpasswd -d username grupname
+   ```
+   Menghapus pengguna `username` dari grup `grupname`.
+
+3. **Menghapus Kata Sandi Grup**
+   ```bash
+   sudo gpasswd -r grupname
+   ```
+   Menghapus kata sandi dari grup `grupname`.
+
+4. **Menetapkan Daftar Anggota Baru untuk Grup**
+   ```bash
+   sudo gpasswd -M user1,user2,user3 grupname
+   ```
+   Menetapkan `user1`, `user2`, dan `user3` sebagai anggota grup `grupname`.
+
+5. **Menetapkan Daftar Administrator untuk Grup**
+   ```bash
+   sudo gpasswd -A admin1,admin2 grupname
+   ```
+   Menetapkan `admin1` dan `admin2` sebagai administrator grup `grupname`.
+
+Untuk informasi lebih lanjut, Anda dapat menggunakan opsi `-h` atau `--help` untuk menampilkan bantuan perintah `gpasswd`.
+
+```bash
+gpasswd -h
+```
+
+Semoga dokumentasi ini membantu! Jika ada pertanyaan lebih lanjut, silakan tanya saja.
