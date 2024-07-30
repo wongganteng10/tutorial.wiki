@@ -7,7 +7,7 @@ Sebelum memulai, pastikan sistem Anda diperbarui:
 
 ```bash
 sudo apt update
-sudo apt upgrade
+sudo apt upgrade >>{OPSIONAL}<<
 ```
 
 ## 2. Instal Apache
