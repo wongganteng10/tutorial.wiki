@@ -14,8 +14,13 @@ Untuk menambahkan pengaturan proxy pada server Ubuntu tanpa menggunakan aplikasi
 
     http_proxy=http://192.168.42.129:7071/
     https_proxy=http://192.168.42.129:7071/
+    
     ```
-
+    **atau**
+    ```
+    export http_proxy="http://192.168.43.1:7071/"
+    export https_proxy="http://192.168.43.1:7071/"
+    ```
     Jika diperlukan, Anda juga dapat menambahkan konfigurasi untuk `no_proxy` untuk mengecualikan beberapa alamat dari penggunaan proxy:
 
     ```
