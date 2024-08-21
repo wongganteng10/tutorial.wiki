@@ -9,6 +9,17 @@ Pertama, buat file `autoboot.rc` di komputer Anda.
 #!/system/bin/sh
 # autoboot.rc - Auto Boot Script for Android
 
+# This script enables mobile data and Wi-Fi automatically when the device boots up or when power is connected.
+
+# Enable Mobile Data
+svc data enable
+
+# Enable Wi-Fi
+svc wifi enable
+
+# Optionally, you can add a delay to ensure services are started properly
+sleep 5
+
 # This script reboots the device automatically when power is connected.
 
 # Check if the device is currently charging
