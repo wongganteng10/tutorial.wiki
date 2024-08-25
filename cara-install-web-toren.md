@@ -1,4 +1,4 @@
-To install the Transmission web interface on your Ubuntu Server 22.04, follow these steps:
+# To install the Transmission web interface on your Ubuntu Server 22.04, follow these steps:
 
 ### Step 1: Update and Upgrade
 First, ensure that your system is up to date by running:
@@ -39,3 +39,53 @@ http://<your-server-ip>:9091
 ```
 
 You may need to adjust your firewall settings to allow access to port 9091 if necessary.
+
+
+
+***
+
+***
+
+***
+
+***
+# Untuk menghapus Transmission dan semua konfigurasinya
+
+Untuk menghapus Transmission dan semua konfigurasinya dari Ubuntu Server 22.04 secara menyeluruh, ikuti langkah-langkah berikut:
+
+### 1. Hentikan Layanan Transmission
+Pastikan layanan Transmission tidak berjalan saat Anda menghapusnya:
+```bash
+sudo systemctl stop transmission-daemon
+```
+
+### 2. Hapus Paket Transmission
+Hapus paket Transmission bersama dengan file konfigurasi yang terkait:
+```bash
+sudo apt purge transmission-cli transmission-common transmission-daemon -y
+```
+
+### 3. Hapus File Konfigurasi dan Data
+Selain menghapus paket, Anda juga perlu menghapus file konfigurasi dan data yang mungkin tersisa:
+```bash
+sudo rm -rf /etc/transmission-daemon/
+sudo rm -rf /var/lib/transmission-daemon/
+sudo rm -rf /var/log/transmission-daemon/
+sudo rm -rf /var/cache/transmission-daemon/
+```
+
+### 4. Hapus Dependensi yang Tidak Diperlukan
+Untuk menghapus dependensi yang tidak lagi diperlukan setelah menghapus Transmission:
+```bash
+sudo apt autoremove -y
+```
+
+### 5. Periksa dan Bersihkan
+Pastikan tidak ada file atau direktori yang tersisa dengan melakukan pencarian:
+```bash
+sudo find / -name '*transmission*'
+```
+
+Hapus hasil pencarian yang relevan jika masih ada.
+
+Dengan langkah-langkah ini, Transmission dan semua komponen terkait seharusnya terhapus sepenuhnya dari sistem Anda.
