@@ -30,6 +30,7 @@ After making your changes, save the file and exit.
 Start the Transmission service again:
 ```bash
 sudo systemctl start transmission-daemon
+sudo systemctl enable transmission-daemon
 ```
 
 ### Step 5: Access the Web Interface
