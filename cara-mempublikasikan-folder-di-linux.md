@@ -81,3 +81,47 @@ http://your-server-ip:9999/
 ```
 
 Gantilah `your-server-ip` dengan alamat IP server kamu. Jika semuanya sudah dikonfigurasi dengan benar, kamu harus dapat melihat dan mengakses isi dari folder `/var/www/download` melalui web.
+
+
+***
+
+***
+
+***
+
+***
+
+
+# Tambahkan konfiugurasi ini jika folder lain ingin di tampilkan di web
+### 1. **Buka file konfigurasi Virtual Host `apache2` contoh file di sini `download.conf`**
+   ```bash
+   sudo nano /etc/apache2/sites-available/download.conf
+   ```
+
+### 2. **Tambahkan konfigurasi berikut**:
+```apache
+    Alias /downloads "/var/lib/transmission-daemon/downloads"
+    <Directory "/var/lib/transmission-daemon/downloads">
+        Options Indexes FollowSymLinks
+        AllowOverride None
+        Require all granted
+    </Directory>
+```
+
+### 3. **Restart Apache**
+
+Restart Apache untuk menerapkan perubahan:
+
+```bash
+sudo systemctl restart apache2
+```
+
+### 4. **Uji Akses di Web**
+
+Akses folder yang dipublikasikan melalui web dengan URL:
+
+```
+http://your-server-ip:9999/
+```
+
+Gantilah `your-server-ip` dengan alamat IP server kamu. Jika semuanya sudah dikonfigurasi dengan benar, kamu harus dapat melihat dan mengakses isi dari folder `/var/www/download` melalui web.
