@@ -21,3 +21,4 @@
 * [Panduan Penggunaan Perintah adduser dan addgroup](https://github.com/wongganteng10/tutorial/wiki/Panduan-Penggunaan-Perintah-adduser-dan-addgroup)
 * [pengaturan proxy tethering pada server Ubuntu](https://github.com/wongganteng10/tutorial/wiki/pengaturan-proxy-tethering-pada-server-Ubuntu)
 * [tutor install wordprass](https://github.com/wongganteng10/tutorial/wiki/tutor-install-wordprass)
+* [membuat wiki di server lokal sendiri](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-wiki-di-server-lokal-sendiri)
