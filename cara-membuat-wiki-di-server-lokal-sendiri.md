@@ -57,6 +57,10 @@ MediaWiki adalah perangkat lunak yang digunakan oleh Wikipedia. Berikut cara men
    ```
    ```bash 
    sudo mv LocalSettings.php /var/www/html/mediawiki
+   sudo chown www-data:www-data /var/www/html/mediawiki/LocalSettings.php
+   ```
+   ```bash 
+   sudo chown www-data:www-data /var/www/html/mediawiki/LocalSettings.php
    ```
 
 ### 2. **DokuWiki**
