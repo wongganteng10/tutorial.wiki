@@ -15,5 +15,9 @@
 * [Jenis‐Jenis Kunci SSH dengan `ssh‐keygen`](https://github.com/wongganteng10/tutorial/wiki/Jenis%E2%80%90Jenis-Kunci-SSH-dengan-%60ssh%E2%80%90keygen%60)
 * [Konfigurasi Netplan di Ubuntu Server](https://github.com/wongganteng10/tutorial/wiki/Konfigurasi-Netplan-di-Ubuntu-Server)
 * [Konfigurasi Samba pada Ubuntu Server](https://github.com/wongganteng10/tutorial/wiki/Konfigurasi-Samba-pada-Ubuntu-Server)
-
-
+* [Panduan passwd Command](https://github.com/wongganteng10/tutorial/wiki/Panduan-passwd-Command)
+* [Panduan Penggunaan Perintah `find`](https://github.com/wongganteng10/tutorial/wiki/Panduan-Penggunaan-Perintah-%60find%60)
+* [Panduan Penggunaan Perintah `usermod`](https://github.com/wongganteng10/tutorial/wiki/Panduan-Penggunaan-Perintah-%60usermod%60)
+* [Panduan Penggunaan Perintah adduser dan addgroup](https://github.com/wongganteng10/tutorial/wiki/Panduan-Penggunaan-Perintah-adduser-dan-addgroup)
+* [pengaturan proxy tethering pada server Ubuntu](https://github.com/wongganteng10/tutorial/wiki/pengaturan-proxy-tethering-pada-server-Ubuntu)
+* [tutor install wordprass](https://github.com/wongganteng10/tutorial/wiki/tutor-install-wordprass)
