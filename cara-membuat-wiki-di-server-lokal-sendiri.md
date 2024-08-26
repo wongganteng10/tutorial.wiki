@@ -36,6 +36,28 @@ MediaWiki adalah perangkat lunak yang digunakan oleh Wikipedia. Berikut cara men
 4. **Akses MediaWiki untuk konfigurasi awal:**
 
    Buka browser dan navigasikan ke `http://localhost/mediawiki`. Ikuti panduan untuk menyelesaikan instalasi dan konfigurasi.
+5. **Masukan konfigurasi `LocalSettings.php` ke folder `/var/www/html/mediawiki`**
+   * **download file Local** dari 
+   ```
+   Selamat! Anda telah berhasil memasang MediaWiki.
+
+   Pemasang telah membuat sebuah berkas LocalSettings.php. Berkas itu berisi semua setelan Anda.
+
+   Anda perlu mengunduh berkas itu dan meletakkannya di direktori instalasi wiki (direktori yang sama dengan 
+   index.php). Pengunduhan akan dimulai secara otomatis.
+
+   Jika pengunduhan tidak terjadi, atau jika Anda membatalkannya, Anda dapat mengulangi pengunduhan dengan 
+   mengeklik tautan berikut:
+
+   [Unduh LocalSettings.php](http://192.168.2.4/mediawiki/mw-config/index.php?localsettings=1)
+   Catatan: Jika Anda tidak melakukannya sekarang, berkas konfigurasi yang dihasilkan ini tidak akan tersedia 
+   lagi setelah Anda keluar dari proses pemasangan tanpa mengunduhnya.
+
+   Setelah melakukannya, Anda dapat [memasuki wiki Anda](http://192.168.2.4/mediawiki/index.php).
+   ```
+   ```bash 
+   sudo mv LocalSettings.php /var/www/html/mediawiki
+   ```
 
 ### 2. **DokuWiki**
 
