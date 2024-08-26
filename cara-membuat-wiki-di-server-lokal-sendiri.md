@@ -9,6 +9,7 @@ MediaWiki adalah perangkat lunak yang digunakan oleh Wikipedia. Berikut cara men
    ```bash
    sudo apt update
    sudo apt install -y apache2 mysql-server php php-mysql libapache2-mod-php
+   sudo apt install -y php-mbstring php-xml php-intl
    ```
 
 2. **Unduh dan ekstrak MediaWiki:**
