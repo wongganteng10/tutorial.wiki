@@ -22,3 +22,4 @@
 * [pengaturan proxy tethering pada server Ubuntu](https://github.com/wongganteng10/tutorial/wiki/pengaturan-proxy-tethering-pada-server-Ubuntu)
 * [tutor install wordprass](https://github.com/wongganteng10/tutorial/wiki/tutor-install-wordprass)
 * [membuat wiki di server lokal sendiri](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-wiki-di-server-lokal-sendiri)
+* [cara membuat email di server](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-email-di-server)
