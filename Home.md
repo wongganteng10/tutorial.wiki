@@ -23,3 +23,4 @@
 * [tutor install wordprass](https://github.com/wongganteng10/tutorial/wiki/tutor-install-wordprass)
 * [membuat wiki di server lokal sendiri](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-wiki-di-server-lokal-sendiri)
 * [cara membuat email di server](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-email-di-server)
+* [cara install nodejs dan npm](https://github.com/wongganteng10/tutorial/wiki/cara-install-nodejs-dan-npm)
