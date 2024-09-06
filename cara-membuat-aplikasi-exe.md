@@ -18,6 +18,7 @@ First, you need Node.js and npm installed. You can install them on your Ubuntu s
 ```bash
 sudo apt update
 sudo apt install nodejs npm
+sudo apt install wine64 wine32
 ```
 
 ### 2. Install Electron
