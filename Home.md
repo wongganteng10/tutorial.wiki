@@ -24,3 +24,4 @@
 * [membuat wiki di server lokal sendiri](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-wiki-di-server-lokal-sendiri)
 * [cara membuat email di server](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-email-di-server)
 * [cara install nodejs dan npm](https://github.com/wongganteng10/tutorial/wiki/cara-install-nodejs-dan-npm)
+* [cara membuat aplikasi `.exe`](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-aplikasi-exe)
