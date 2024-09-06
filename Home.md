@@ -25,3 +25,4 @@
 * [cara membuat email di server](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-email-di-server)
 * [cara install nodejs dan npm](https://github.com/wongganteng10/tutorial/wiki/cara-install-nodejs-dan-npm)
 * [cara membuat aplikasi `.exe`](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-aplikasi-exe)
+* [cara download paket npm dan menjalankan secara ofline](https://github.com/wongganteng10/tutorial/wiki/cara-download-paket-npm-dan-menjalankan-secara-ofline)
