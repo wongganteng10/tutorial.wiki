@@ -199,7 +199,7 @@ You can now use VirtualBox to test your application in a Windows environment, or
 ***
 
 ***
-
+# membuat aplikasi Electron menjadi portabel
 Untuk membuat aplikasi Electron menjadi portabel, Anda bisa mengikuti langkah-langkah berikut. Aplikasi portabel tidak memerlukan instalasi dan dapat dijalankan langsung dari folder tempat aplikasi tersebut diekstrak. Ini membuat distribusi dan penggunaan lebih fleksibel. Berikut adalah panduan untuk membuat aplikasi Electron portabel:
 
 ### 1. **Siapkan Proyek Anda**
