@@ -27,3 +27,4 @@
 * [cara membuat aplikasi `.exe`](https://github.com/wongganteng10/tutorial/wiki/cara-membuat-aplikasi-exe)
 * [cara download paket npm dan menjalankan secara ofline](https://github.com/wongganteng10/tutorial/wiki/cara-download-paket-npm-dan-menjalankan-secara-ofline)
 * [link ISO](https://github.com/wongganteng10/tutorial/wiki/link-iso)
+* [file sharing windows ke ubuntu virtualBox](https://github.com/wongganteng10/tutorial/wiki/file-sharing-windows-ke-ubuntu-virtualBox)
