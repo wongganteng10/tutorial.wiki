@@ -28,3 +28,4 @@
 * [cara download paket npm dan menjalankan secara ofline](https://github.com/wongganteng10/tutorial/wiki/cara-download-paket-npm-dan-menjalankan-secara-ofline)
 * [link ISO](https://github.com/wongganteng10/tutorial/wiki/link-iso)
 * [file sharing windows ke ubuntu virtualBox](https://github.com/wongganteng10/tutorial/wiki/file-sharing-windows-ke-ubuntu-virtualBox)
+* [membuat perintah bash tanpa henti menggunakan loop](https://github.com/wongganteng10/tutorial/wiki/membuat-perintah-bash-tanpa-henti-menggunakan-loop)
