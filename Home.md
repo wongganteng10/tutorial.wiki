@@ -31,4 +31,4 @@
 * [membuat perintah bash tanpa henti menggunakan loop](https://github.com/wongganteng10/tutorial/wiki/membuat-perintah-bash-tanpa-henti-menggunakan-loop)
 * [mencari proses yang sedang berjalan pada terminal](https://github.com/wongganteng10/tutorial/wiki/mencari-proses-yang-sedang-berjalan-pada-terminal)
 * [langkah-langkah untuk menginstal dan menguninstall Google Chrome di Ubuntu](https://github.com/wongganteng10/tutorial/wiki/langkah%E2%80%90langkah-untuk-menginstal-dan-menguninstall-Google-Chrome-di-Ubuntu)
-* [Memperbarui Paket di Linux Menggunakan sudo apt install --only-upgrade]
+* [[Memperbarui Paket di Linux Menggunakan sudo apt install --only-upgrade]]
