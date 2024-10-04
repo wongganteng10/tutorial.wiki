@@ -47,6 +47,52 @@ Skrip ini digunakan untuk melakukan upgrade pada beberapa paket di sistem operas
     # Remove unnecessary packages
     sudo apt autoremove -y
     ```
+atau
+```bash
+#!/bin/bash
+
+# Daftar paket yang akan di-upgrade
+packages=(
+    accountsservice
+    aircrack-ng
+    alsa-ucm-conf
+    apache2-bin
+    apache2-data
+    apache2-utils
+    apache2
+    apparmor
+    apt-utils
+    apt
+    arp-scan
+    arping
+    at-spi2-core
+    atftpd
+    atril
+    avahi-daemon
+    axel
+)
+
+# Inisialisasi counter
+i=0
+total_packages=${#packages[@]}
+
+# Menggunakan while loop untuk upgrade paket
+while [ $i -lt $total_packages ]; do
+    sudo apt install --only-upgrade "${packages[$i]}" -y
+    i=$((i + 1))
+
+    # Jalankan autoremove setiap 5 paket
+    if (( i % 5 == 0 )); then
+        sudo apt autoremove -y
+    fi
+done
+
+# Jika ada paket yang tersisa setelah loop, jalankan autoremove sekali lagi
+if (( total_packages % 5 != 0 )); then
+    sudo apt autoremove -y
+fi
+```
+
 
 2. **Berikan Izin Eksekusi**: Setelah menyimpan file, berikan izin eksekusi dengan perintah berikut:
     ```bash
