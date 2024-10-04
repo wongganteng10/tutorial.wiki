@@ -79,3 +79,49 @@ Skrip ini memudahkan pengguna untuk memperbarui beberapa paket sekaligus dengan 
 --- 
 
 Anda dapat menyesuaikan format dan isi sesuai kebutuhan spesifik wiki Anda.
+***
+
+***
+
+***
+Untuk mengurangi pengulangan perintah yang sama, kita bisa menggunakan struktur perulangan di bash. Berikut adalah versi script yang menggunakan perulangan untuk melakukan upgrade paket:
+
+```bash
+#!/bin/bash
+
+# Daftar paket yang akan di-upgrade
+packages=(
+    accountsservice
+    aircrack-ng
+    alsa-ucm-conf
+    apache2-bin
+    apache2-data
+    apache2-utils
+    apache2
+    apparmor
+    apt-utils
+    apt
+    arp-scan
+    arping
+    at-spi2-core
+    atftpd
+    atril
+    avahi-daemon
+    axel
+)
+
+# Menggunakan perulangan untuk upgrade paket
+for package in "${packages[@]}"; do
+    sudo apt install --only-upgrade "$package" -y
+done
+
+# Remove unnecessary packages
+sudo apt autoremove -y
+```
+
+Penjelasan:
+- Array `packages` berisi nama-nama paket yang ingin di-upgrade.
+- Perulangan `for` akan mengeksekusi perintah upgrade untuk setiap paket yang ada di dalam array.
+- Pada akhir skrip, `sudo apt autoremove -y` dijalankan untuk menghapus paket yang tidak diperlukan.
+
+Anda bisa menyimpan skrip ini dalam file `.sh`, memberikan izin eksekusi, dan menjalankannya seperti sebelumnya.
