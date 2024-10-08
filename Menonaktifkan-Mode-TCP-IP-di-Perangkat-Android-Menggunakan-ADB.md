@@ -41,3 +41,37 @@ Untuk menonaktifkan mode TCP/IP di perangkat Android menggunakan ADB, Anda dapat
 Jika Anda mengalami kesulitan atau ada pertanyaan lebih lanjut, silakan beri tahu!
 
 --- 
+
+***
+
+***
+
+***
+Berikut adalah contoh script `.bat` untuk menonaktifkan mode TCP/IP pada perangkat Android dengan menggunakan ADB:
+
+1. **Buka Notepad** dan salin script berikut:
+
+   ```bat
+   @echo off
+   echo Disconnecting TCP/IP...
+   adb disconnect
+   if errorlevel 1 (
+       echo Failed to disconnect TCP/IP.
+       pause
+   ) else (
+       echo TCP/IP disconnected successfully.
+   )
+   pause
+   ```
+
+2. **Simpan file ini** dengan nama `disable_tcpip.bat`.
+
+   - Pada Notepad, pilih *File* → *Save As...*.
+   - Di kotak *Save as type*, pilih *All Files*.
+   - Simpan dengan nama `disable_tcpip.bat`.
+
+3. **Jalankan file** dengan klik dua kali file `.bat` yang telah dibuat. Script ini akan mencoba untuk memutuskan koneksi TCP/IP, dan jika berhasil, akan menampilkan pesan sukses; jika gagal, akan menampilkan pesan kesalahan dan menunggu input.
+
+### Catatan
+- Pastikan `adb.exe` berada di dalam PATH sistem Anda atau berada di direktori yang sama dengan file `.bat` agar script dapat dijalankan tanpa masalah. 
+- Jika ADB tidak terdeteksi, Anda mungkin perlu menambahkan jalur ke direktori ADB ke dalam sistem PATH atau menyalin `adb.exe` ke direktori di mana file `.bat` disimpan.
