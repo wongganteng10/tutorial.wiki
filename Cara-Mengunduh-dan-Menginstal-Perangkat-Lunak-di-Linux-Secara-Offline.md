@@ -92,6 +92,86 @@ Panduan ini memberikan gambaran umum tentang cara mengunduh dan menginstal peran
 
 ***
 
+***
+
+Untuk menginstal Nginx secara offline di Ubuntu, Anda perlu menyiapkan beberapa file paket terlebih dahulu. Berikut langkah-langkahnya:
+
+### 1. **Persiapkan Sistem yang Terhubung ke Internet**
+
+Sebelum Anda dapat menginstal Nginx secara offline, Anda harus mengunduh paket yang diperlukan di sistem yang terhubung ke internet.
+
+1. **Update Repositori dan Unduh Nginx:**
+   ```bash
+   sudo apt update
+   sudo apt install --download-only nginx
+   ```
+
+2. **Cari File Paket Nginx:**
+   Setelah mengunduh, file paket akan berada di direktori cache apt:
+   ```bash
+   ls /var/cache/apt/archives/nginx*
+   ```
+
+3. **Salin File Paket:**
+   Salin semua file `.deb` yang diunduh dari direktori ini ke USB atau media penyimpanan lainnya.
+
+### 2. **Transfer ke Sistem Offline**
+
+1. **Pindahkan File Paket:**
+   Pindahkan file-file `.deb` tersebut ke sistem yang tidak terhubung ke internet.
+
+### 3. **Instalasi Nginx di Sistem Offline**
+
+1. **Arahkan ke Direktori File Paket:**
+   Buka terminal dan arahkan ke direktori tempat Anda menyimpan file-file `.deb`:
+   ```bash
+   cd /path/to/directory
+   ```
+
+2. **Instal Nginx:**
+   Jalankan perintah berikut untuk menginstal Nginx:
+   ```bash
+   sudo dpkg -i nginx*.deb
+   ```
+
+3. **Perbaiki Ketergantungan:**
+   Jika ada ketergantungan yang hilang, Anda mungkin perlu mengunduh paket-paket tersebut juga dan menginstalnya dengan cara yang sama.
+
+4. **Mulai Nginx:**
+   Setelah instalasi selesai, mulai layanan Nginx:
+   ```bash
+   sudo systemctl start nginx
+   ```
+
+5. **Cek Status Nginx:**
+   Pastikan Nginx berjalan dengan baik:
+   ```bash
+   sudo systemctl status nginx
+   ```
+
+### Catatan
+
+- Jika Anda menggunakan versi tertentu dari Ubuntu, pastikan Anda mengunduh paket yang sesuai dengan versi tersebut.
+- Anda juga bisa mempertimbangkan untuk mengunduh semua ketergantungan yang diperlukan bersama dengan Nginx. Anda bisa menggunakan perintah `apt-get install --print-uris` untuk mendapatkan daftar paket dan URL-nya jika Anda membutuhkan paket tambahan.
+
+Jika Anda memerlukan bantuan lebih lanjut, beri tahu saya!
+
+
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+
+
 Berikut adalah wiki yang Anda minta tentang cara mengunduh dan menginstal Nginx secara offline:
 
 ---
@@ -184,3 +264,10 @@ sudo apt install --download-only -o dir::cache=~/nginx nginx
 Tujuan dari perintah ini adalah untuk mengunduh semua file paket yang diperlukan untuk Nginx ke direktori `~/nginx` sehingga Anda dapat mentransfernya ke sistem lain yang tidak terhubung ke internet dan menginstalnya di sana. Ini sangat berguna ketika Anda ingin melakukan instalasi di lingkungan yang tidak memiliki akses internet.
 
 Jika Anda masih ada kebingungan atau pertanyaan lain mengenai langkah-langkah tersebut, silakan beri tahu!
+***
+
+***
+
+***
+
+***
