@@ -36,3 +36,4 @@
 * [[Menonaktifkan Mode TCP/IP di Perangkat Android Menggunakan ADB]]
 * [[Cara Menghapus Remote Git dan Konfigurasi Global Git]]
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
+* [[Cara Mengunduh dan Menginstal Perangkat Lunak di Linux Secara Offline]]
