@@ -160,6 +160,8 @@ ssh-keygen [opsi]
    Untuk menyalin kunci publik ke server yang ingin Anda akses, Anda dapat menggunakan `ssh-copy-id`.
    ```bash
    ssh-copy-id user@remote_host
+   
+   scp path_to_your_file username@server_ip:/path/on/server
    ```
    Jika `ssh-copy-id` tidak tersedia, Anda dapat menyalin kunci publik secara manual dengan menambahkan isi dari `~/.ssh/id_rsa.pub` ke `~/.ssh/authorized_keys` pada server remote.
 
@@ -193,6 +195,8 @@ ssh-keygen [opsi]
 4. **Menyalin Kunci Publik ke Server Remote:**
    ```bash
    ssh-copy-id user@remote_host
+   
+   scp path_to_your_file username@server_ip:/path/on/server
    ```
 
 ### Tips Keamanan
