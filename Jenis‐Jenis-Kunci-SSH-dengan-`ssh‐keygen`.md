@@ -162,6 +162,8 @@ ssh-keygen [opsi]
    ssh-copy-id user@remote_host
    
    scp path_to_your_file username@server_ip:/path/on/server
+
+   scp id_rsa.pub ubuntu@192.168.1.2:~/.ssh
    ```
    Jika `ssh-copy-id` tidak tersedia, Anda dapat menyalin kunci publik secara manual dengan menambahkan isi dari `~/.ssh/id_rsa.pub` ke `~/.ssh/authorized_keys` pada server remote.
 
@@ -197,6 +199,8 @@ ssh-keygen [opsi]
    ssh-copy-id user@remote_host
    
    scp path_to_your_file username@server_ip:/path/on/server
+
+   scp id_rsa.pub ubuntu@192.168.1.2:~/.ssh
    ```
 
 ### Tips Keamanan
