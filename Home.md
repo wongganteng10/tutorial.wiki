@@ -37,3 +37,4 @@
 * [[Cara Menghapus Remote Git dan Konfigurasi Global Git]]
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
 * [[Cara Mengunduh dan Menginstal Perangkat Lunak di Linux Secara Offline]]
+* [[Menggunakan Hostname dengan Alamat IP Dinamis Tanpa ddclient]]
