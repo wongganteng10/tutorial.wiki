@@ -39,3 +39,4 @@
 * [[Cara Mengunduh dan Menginstal Perangkat Lunak di Linux Secara Offline]]
 * [[Menggunakan Hostname dengan Alamat IP Dinamis Tanpa ddclient]]
 * [[Panduan Membuat Wordlist Password Sendiri untuk Menguji Keamanan Login Server]]
+* [[membuat wordlist password di linux]]
