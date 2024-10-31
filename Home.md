@@ -43,4 +43,4 @@
 * [[perintah dasar Aircrack-ng]]
 * [[Penggunaan sed untuk Mengganti Teks dalam File]]
 * [[Menghapus Karakter Carriage Return dari File dengan]]
-* [[eror `/bin/bash^M` di file `.sh`]]
+* [[eror (/bin/bash^M) di file .sh]]
