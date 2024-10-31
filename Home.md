@@ -40,3 +40,4 @@
 * [[Menggunakan Hostname dengan Alamat IP Dinamis Tanpa ddclient]]
 * [[Panduan Membuat Wordlist Password Sendiri untuk Menguji Keamanan Login Server]]
 * [[membuat wordlist password di linux]]
+* [[perintah dasar Aircrack-ng]]
