@@ -42,3 +42,4 @@
 * [[membuat wordlist password di linux]]
 * [[perintah dasar Aircrack-ng]]
 * [[Penggunaan sed untuk Mengganti Teks dalam File]]
+* [[Menghapus Karakter Carriage Return dari File dengan]]
