@@ -45,3 +45,4 @@
 * [[Menghapus Karakter Carriage Return dari File dengan]]
 * [[eror (/bin/bash^M) di file .sh]]
 * [[Menebak Password WiFi Per Karakter Menggunakan Hashcat]]
+* [[Memecahkan File .cap dan Menampilkan Password Per Huruf Menggunakan Aircrack-ng]]
