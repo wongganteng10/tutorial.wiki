@@ -45,6 +45,23 @@ Mengatasi peringatan tentang `gateway4` yang sudah tidak direkomendasikan dan me
                - 8.8.4.4
      ```
 
+     atau
+
+     ```
+     network:
+       version: 2
+       renderer: networkd
+       ethernets:
+         enp0s8:
+           dhcp4: no
+           addresses: [192.168.1.100/24]  # Ganti dengan alamat IP yang Anda inginkan
+           routes:
+             - to: 0.0.0.0/0
+               via: 192.168.1.1  # Ganti dengan gateway yang sesuai
+           nameservers:
+             addresses: [8.8.8.8, 8.8.4.4]  # DNS Google
+     ```
+
 3. **Simpan Perubahan dan Terapkan Konfigurasi**:
    - Simpan file konfigurasi yang telah diedit.
    - Terapkan konfigurasi baru dengan menjalankan perintah:
