@@ -47,3 +47,4 @@
 * [[Menebak Password WiFi Per Karakter Menggunakan Hashcat]]
 * [[Memecahkan File .cap dan Menampilkan Password Per Huruf Menggunakan Aircrack-ng]]
 * [[Perintah Macchanger linux]]
+* [[usb wifi atheros]]
