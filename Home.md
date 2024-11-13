@@ -48,3 +48,5 @@
 * [[Memecahkan File .cap dan Menampilkan Password Per Huruf Menggunakan Aircrack-ng]]
 * [[Perintah Macchanger linux]]
 * [[Untuk menghubungkan TP‐Link TL‐WR722N ke server Ubuntu]]
+
+* [[Mengubah dan Mengembalikan MAC Address pada Linux]]
