@@ -50,3 +50,5 @@
 * [[Untuk menghubungkan TP‐Link TL‐WR722N ke server Ubuntu]]
 
 * [[Mengubah dan Mengembalikan MAC Address pada Linux]]
+
+* [[Panduan Lengkap Menggunakan wget: Unduh File dari Internet dengan Mudah]]
