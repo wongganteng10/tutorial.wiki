@@ -1,0 +1,284 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Berikut adalah panduan lengkap untuk perintah <strong><code inline="">wget</code></strong>, sebuah tool command-line untuk mengunduh file dari internet melalui protokol HTTP, HTTPS, dan FTP.</p>
+<hr>
+<h2><strong>Apa Itu wget?</strong></h2>
+<p><code inline="">wget</code> adalah utilitas non-interaktif yang digunakan untuk mengambil file dari web. Karena bersifat non-interaktif, <code inline="">wget</code> dapat berjalan di latar belakang bahkan setelah sesi pengguna berakhir. Cocok untuk mengotomatiskan pengunduhan file, mirror situs web, dan mendukung resume unduhan.</p>
+<hr>
+<h2><strong>Sintaks Umum</strong></h2>
+<pre><code class="language-bash">wget [opsi] [URL]
+</code></pre>
+<hr>
+<h2><strong>Fitur Utama wget</strong></h2>
+<ul>
+<li><strong>Mendukung Protokol HTTP, HTTPS, FTP.</strong></li>
+<li><strong>Resume Unduhan.</strong></li>
+<li><strong>Mirror Situs Web.</strong></li>
+<li><strong>Non-Interaktif.</strong></li>
+<li><strong>Mendukung Proxy.</strong></li>
+<li><strong>Dapat diatur menggunakan file konfigurasi.</strong></li>
+</ul>
+<hr>
+<h2><strong>Instalasi wget</strong></h2>
+<ol>
+<li><strong>Ubuntu/Debian:</strong>
+<pre><code class="language-bash">sudo apt update
+sudo apt install wget
+</code></pre>
+</li>
+<li><strong>CentOS/RHEL:</strong>
+<pre><code class="language-bash">sudo yum install wget
+</code></pre>
+</li>
+<li><strong>Arch Linux:</strong>
+<pre><code class="language-bash">sudo pacman -S wget
+</code></pre>
+</li>
+<li><strong>Windows:</strong>
+<ul>
+<li>Unduh versi Windows dari <a href="https://eternallybored.org/misc/wget/">GNU wget</a>.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2><strong>Contoh Penggunaan wget</strong></h2>
+<h3><strong>1. Unduh File Sederhana</strong></h3>
+<pre><code class="language-bash">wget http://example.com/file.zip
+</code></pre>
+<h3><strong>2. Ubah Nama File Setelah Unduhan</strong></h3>
+<pre><code class="language-bash">wget -O nama_baru.zip http://example.com/file.zip
+</code></pre>
+<h3><strong>3. Resume Unduhan yang Terputus</strong></h3>
+<pre><code class="language-bash">wget -c http://example.com/largefile.zip
+</code></pre>
+<h3><strong>4. Unduh Daftar URL dari File</strong></h3>
+<pre><code class="language-bash">wget -i daftar-url.txt
+</code></pre>
+<h3><strong>5. Unduh Semua File dalam Folder</strong></h3>
+<pre><code class="language-bash">wget -r http://example.com/folder/
+</code></pre>
+<h3><strong>6. Mirror Situs Web Secara Lokal</strong></h3>
+<pre><code class="language-bash">wget --mirror -p --convert-links -P ./lokal http://example.com
+</code></pre>
+<h3><strong>7. Unduh dengan Proxy</strong></h3>
+<pre><code class="language-bash">wget -e use_proxy=yes -e http_proxy=proxy.example.com:8080 http://example.com/file.zip
+</code></pre>
+<h3><strong>8. Batas Kecepatan Unduhan</strong></h3>
+<pre><code class="language-bash">wget --limit-rate=500k http://example.com/largefile.zip
+</code></pre>
+<h3><strong>9. Unduh dengan Otentikasi HTTP</strong></h3>
+<pre><code class="language-bash">wget --http-user=username --http-password=password http://example.com/protected/file.zip
+</code></pre>
+<h3><strong>10. Unduh dari Server FTP</strong></h3>
+<pre><code class="language-bash">wget ftp://username:password@ftp.example.com/file.zip
+</code></pre>
+<hr>
+<h2><strong>Opsi-Opsi wget yang Sering Digunakan</strong></h2>
+
+Opsi | Deskripsi
+-- | --
+-O file | Simpan file dengan nama tertentu.
+-c | Lanjutkan unduhan yang terputus.
+-r | Unduh direktori secara rekursif.
+--mirror | Mirror situs web.
+--limit-rate=RATE | Batasi kecepatan unduhan. Contoh: 500k atau 1m.
+-i file | Membaca URL dari file.
+--user / --password | Otentikasi dengan username dan password.
+--no-check-certificate | Abaikan validasi sertifikat SSL.
+-t N | Tentukan jumlah percobaan ulang (N) jika gagal.
+--timeout=SECONDS | Atur batas waktu koneksi. Default: 900 detik.
+--random-wait | Menunggu secara acak sebelum permintaan berikutnya (anti-banned).
+
+
+<hr>
+<h2><strong>Contoh Kombinasi wget</strong></h2>
+<h3><strong>1. Mirror Situs dengan Batas Kecepatan dan Timeout</strong></h3>
+<pre><code class="language-bash">wget --mirror --limit-rate=200k --timeout=30 -P ./backup http://example.com
+</code></pre>
+<h3><strong>2. Unduh Semua Gambar dari Halaman Web</strong></h3>
+<pre><code class="language-bash">wget -A jpg,jpeg,png -r -l1 -nd http://example.com/gallery/
+</code></pre>
+<h3><strong>3. Unduh Menggunakan Proxy dengan Resume</strong></h3>
+<pre><code class="language-bash">wget -c --proxy=on --http-proxy=proxy.example.com:8080 http://example.com/file.zip
+</code></pre>
+<hr>
+<h2><strong>Konfigurasi wget</strong></h2>
+<p><strong>File Konfigurasi Default:</strong></p>
+<ul>
+<li>Lokasi: <code inline="">~/.wgetrc</code></li>
+</ul>
+<p><strong>Contoh Isi File:</strong></p>
+<pre><code class="language-plaintext">use_proxy = on
+http_proxy = proxy.example.com:8080
+https_proxy = proxy.example.com:8080
+wait = 1
+random_wait = on
+</code></pre>
+<hr>
+<h2><strong>Debugging wget</strong></h2>
+<p>Untuk memeriksa detail proses, gunakan:</p>
+<pre><code class="language-bash">wget -d http://example.com/file.zip
+</code></pre>
+<hr>
+<p>Dengan memahami perintah dan opsi di atas, Anda dapat menggunakan <code inline="">wget</code> untuk berbagai keperluan pengunduhan otomatis. Jika Anda memerlukan penjelasan tambahan, beri tahu saya!</p></body></html><!--EndFragment-->
+</body>
+</html>Berikut adalah panduan lengkap untuk perintah **`wget`**, sebuah tool command-line untuk mengunduh file dari internet melalui protokol HTTP, HTTPS, dan FTP. 
+
+---
+
+## **Apa Itu wget?**
+`wget` adalah utilitas non-interaktif yang digunakan untuk mengambil file dari web. Karena bersifat non-interaktif, `wget` dapat berjalan di latar belakang bahkan setelah sesi pengguna berakhir. Cocok untuk mengotomatiskan pengunduhan file, mirror situs web, dan mendukung resume unduhan.
+
+---
+
+## **Sintaks Umum**
+```bash
+wget [opsi] [URL]
+```
+
+---
+
+## **Fitur Utama wget**
+- **Mendukung Protokol HTTP, HTTPS, FTP.**
+- **Resume Unduhan.**
+- **Mirror Situs Web.**
+- **Non-Interaktif.**
+- **Mendukung Proxy.**
+- **Dapat diatur menggunakan file konfigurasi.**
+
+---
+
+## **Instalasi wget**
+1. **Ubuntu/Debian:**
+   ```bash
+   sudo apt update
+   sudo apt install wget
+   ```
+2. **CentOS/RHEL:**
+   ```bash
+   sudo yum install wget
+   ```
+3. **Arch Linux:**
+   ```bash
+   sudo pacman -S wget
+   ```
+4. **Windows:**
+   - Unduh versi Windows dari [[GNU wget](https://eternallybored.org/misc/wget/)](https://eternallybored.org/misc/wget/).
+
+---
+
+## **Contoh Penggunaan wget**
+
+### **1. Unduh File Sederhana**
+```bash
+wget http://example.com/file.zip
+```
+
+### **2. Ubah Nama File Setelah Unduhan**
+```bash
+wget -O nama_baru.zip http://example.com/file.zip
+```
+
+### **3. Resume Unduhan yang Terputus**
+```bash
+wget -c http://example.com/largefile.zip
+```
+
+### **4. Unduh Daftar URL dari File**
+```bash
+wget -i daftar-url.txt
+```
+
+### **5. Unduh Semua File dalam Folder**
+```bash
+wget -r http://example.com/folder/
+```
+
+### **6. Mirror Situs Web Secara Lokal**
+```bash
+wget --mirror -p --convert-links -P ./lokal http://example.com
+```
+
+### **7. Unduh dengan Proxy**
+```bash
+wget -e use_proxy=yes -e http_proxy=proxy.example.com:8080 http://example.com/file.zip
+```
+
+### **8. Batas Kecepatan Unduhan**
+```bash
+wget --limit-rate=500k http://example.com/largefile.zip
+```
+
+### **9. Unduh dengan Otentikasi HTTP**
+```bash
+wget --http-user=username --http-password=password http://example.com/protected/file.zip
+```
+
+### **10. Unduh dari Server FTP**
+```bash
+wget ftp://username:password@ftp.example.com/file.zip
+```
+
+---
+
+## **Opsi-Opsi wget yang Sering Digunakan**
+
+| Opsi                  | Deskripsi                                                                 |
+|-----------------------|---------------------------------------------------------------------------|
+| `-O file`             | Simpan file dengan nama tertentu.                                        |
+| `-c`                  | Lanjutkan unduhan yang terputus.                                         |
+| `-r`                  | Unduh direktori secara rekursif.                                         |
+| `--mirror`            | Mirror situs web.                                                       |
+| `--limit-rate=RATE`   | Batasi kecepatan unduhan. Contoh: `500k` atau `1m`.                      |
+| `-i file`             | Membaca URL dari file.                                                  |
+| `--user` / `--password` | Otentikasi dengan username dan password.                              |
+| `--no-check-certificate` | Abaikan validasi sertifikat SSL.                                     |
+| `-t N`                | Tentukan jumlah percobaan ulang (`N`) jika gagal.                       |
+| `--timeout=SECONDS`   | Atur batas waktu koneksi. Default: 900 detik.                           |
+| `--random-wait`       | Menunggu secara acak sebelum permintaan berikutnya (anti-banned).       |
+
+---
+
+## **Contoh Kombinasi wget**
+
+### **1. Mirror Situs dengan Batas Kecepatan dan Timeout**
+```bash
+wget --mirror --limit-rate=200k --timeout=30 -P ./backup http://example.com
+```
+
+### **2. Unduh Semua Gambar dari Halaman Web**
+```bash
+wget -A jpg,jpeg,png -r -l1 -nd http://example.com/gallery/
+```
+
+### **3. Unduh Menggunakan Proxy dengan Resume**
+```bash
+wget -c --proxy=on --http-proxy=proxy.example.com:8080 http://example.com/file.zip
+```
+
+---
+
+## **Konfigurasi wget**
+**File Konfigurasi Default:**
+- Lokasi: `~/.wgetrc`
+
+**Contoh Isi File:**
+```plaintext
+use_proxy = on
+http_proxy = proxy.example.com:8080
+https_proxy = proxy.example.com:8080
+wait = 1
+random_wait = on
+```
+
+---
+
+## **Debugging wget**
+Untuk memeriksa detail proses, gunakan:
+```bash
+wget -d http://example.com/file.zip
+```
+
+---
+
+Dengan memahami perintah dan opsi di atas, Anda dapat menggunakan `wget` untuk berbagai keperluan pengunduhan otomatis. Jika Anda memerlukan penjelasan tambahan, beri tahu saya!
