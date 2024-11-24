@@ -52,3 +52,5 @@
 * [[Mengubah dan Mengembalikan MAC Address pada Linux]]
 
 * [[Panduan Lengkap Menggunakan wget: Unduh File dari Internet dengan Mudah]]
+
+* [[Cara Install Google Chrome di Linux Menggunakan Terminal]]
