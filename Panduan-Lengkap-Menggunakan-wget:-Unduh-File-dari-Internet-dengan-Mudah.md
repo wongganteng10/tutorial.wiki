@@ -385,3 +385,66 @@ Jika Anda tidak dapat mengakses daftar file atau server tidak mengizinkan indeks
 2. Jika menggunakan pola angka seperti `101001`, `101002`, dll., gunakan skrip atau alat otomatis.
 
 Jika server memiliki proteksi atau Anda membutuhkan metode yang lebih spesifik, beri tahu detail tambahan!
+---
+---
+---
+---
+
+Kalau Anda ingin mendownload file dari sebuah URL **secara full local**, artinya Anda ingin mendownload seluruh konten yang tersedia di URL tersebut agar bisa diakses tanpa koneksi internet. Berikut adalah langkah-langkahnya:
+
+---
+
+### **1. Menggunakan `wget` untuk Mirror Situs**
+#### **Langkah:**
+1. Pastikan `wget` terinstal di sistem Anda.
+   - **Debian/Ubuntu:** `sudo apt install wget`
+   - **Windows:** Gunakan versi WSL atau download `wget` untuk Windows.
+2. Jalankan perintah ini untuk memirror situs secara lokal:
+   ```bash
+   wget --mirror --convert-links --adjust-extension --page-requisites --no-parent  https://example.com
+   ```
+   atau 
+
+   ```bash
+   wget --mirror --convert-links --adjust-extension --page-requisites --no-parent --no-check-certificate https://example.com
+   ```
+   Penjelasan opsi:
+   - `--mirror`: Untuk mendownload seluruh situs.
+   - `--convert-links`: Mengubah tautan agar bisa diakses offline.
+   - `--adjust-extension`: Menyesuaikan ekstensi file (HTML, CSS, JS).
+   - `--page-requisites`: Mendownload semua elemen (gambar, CSS, JS).
+   - `--no-parent`: Hanya mendownload direktori target.
+
+3. Semua file akan disimpan di folder lokal sesuai dengan struktur situs aslinya.
+
+---
+
+### **2. Menggunakan `HTTrack`**
+#### **Langkah:**
+1. **Install HTTrack**:
+   - **Debian/Ubuntu:** `sudo apt install httrack`
+   - **Windows:** Download dari [[httrack.com](https://www.httrack.com/)](https://www.httrack.com).
+2. Jalankan perintah ini:
+   ```bash
+   httrack "https://example.com" -O ./example-site
+   ```
+   Penjelasan:
+   - `"https://example.com"`: URL situs yang ingin didownload.
+   - `-O ./example-site`: Lokasi folder tempat menyimpan file.
+3. Tunggu hingga proses selesai, lalu buka file di folder lokal.
+
+---
+
+### **3. Menggunakan Browser (Manual Download)**
+Jika situsnya sederhana:
+1. Buka URL di browser.
+2. Klik kanan pada halaman > **Save Page As** atau **Simpan Halaman Sebagai**.
+3. Pilih opsi **Web Page, Complete**.
+4. File HTML dan resource pendukung (gambar, CSS, dll.) akan tersimpan di folder yang sama.
+
+---
+
+### **4. Pastikan Tidak Melanggar Ketentuan**
+- Sebelum mendownload full local, pastikan Anda memiliki izin, terutama jika situs tersebut memiliki konten berhak cipta atau melarang scraping/mirroring dalam **Terms of Service**.
+
+Jika membutuhkan panduan lebih rinci, beri tahu saya! 😊
