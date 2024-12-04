@@ -280,5 +280,67 @@ wget -d http://example.com/file.zip
 ```
 
 ---
+---
+---
+---
+
+Untuk mendownload file dari URL seperti `http://example.com/asset/poto/`, berikut beberapa cara yang bisa dilakukan:
+
+### 1. **Menggunakan `wget` di Terminal (Linux/Windows dengan WSL)**
+Jika direktori itu berisi file yang dapat diunduh, gunakan:
+
+```bash
+wget -r -np -nH --cut-dirs=2 -R "index.html*" http://example.com/asset/poto/
+```
+
+- **`-r`**: Mendownload secara rekursif.
+- **`-np`**: Tidak naik ke direktori atas.
+- **`-nH`**: Mengabaikan nama host pada struktur direktori.
+- **`--cut-dirs=2`**: Mengabaikan 2 tingkat direktori pertama.
+- **`-R "index.html*"`**: Mengabaikan file `index.html`.
+
+### 2. **Menggunakan `curl`**
+Jika file yang diinginkan adalah satu file:
+
+```bash
+curl -O http://example.com/asset/poto/namafile.jpg
+```
+
+Jika ingin mendownload semua file dengan format tertentu:
+
+```bash
+curl -O http://example.com/asset/poto/*.jpg
+```
+
+### 3. **Menggunakan Browser**
+1. Buka URL `http://example.com/asset/poto/` di browser.
+2. Jika terlihat daftar file, klik kanan pada file dan pilih **"Save Link As..."** untuk menyimpannya.
+
+### 4. **Menggunakan Python Script**
+Jika Anda ingin mendownload banyak file dengan skrip:
+
+```python
+import requests
+from bs4 import BeautifulSoup
+
+url = "http://example.com/asset/poto/"
+response = requests.get(url)
+soup = BeautifulSoup(response.text, 'html.parser')
+
+for link in soup.find_all('a'):
+    href = link.get('href')
+    if href.endswith(('.jpg', '.png')):  # Ubah sesuai kebutuhan
+        file_url = url + href
+        file_response = requests.get(file_url)
+        with open(href, 'wb') as f:
+            f.write(file_response.content)
+```
+
+Pastikan pustaka `requests` dan `beautifulsoup4` sudah terinstal.
+
+---
+
+Apakah Anda memiliki akses langsung ke daftar file di direktori tersebut? Jika tidak, pengaturan server mungkin memblokir akses langsung ke file.
+
 
 Dengan memahami perintah dan opsi di atas, Anda dapat menggunakan `wget` untuk berbagai keperluan pengunduhan otomatis. Jika Anda memerlukan penjelasan tambahan, beri tahu saya!
