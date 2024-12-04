@@ -344,3 +344,44 @@ Apakah Anda memiliki akses langsung ke daftar file di direktori tersebut? Jika t
 
 
 Dengan memahami perintah dan opsi di atas, Anda dapat menggunakan `wget` untuk berbagai keperluan pengunduhan otomatis. Jika Anda memerlukan penjelasan tambahan, beri tahu saya!
+
+---
+---
+---
+
+Jika Anda ingin mendownload file dengan pola tertentu, seperti `http://example.com/asset/poto/1010*` (semua file yang nama filenya diawali dengan `1010`), Anda bisa menggunakan **wget** atau **curl** dengan sedikit penyesuaian.
+
+### **Menggunakan wget dengan Pola File**
+Gunakan opsi `--accept` untuk mendownload file berdasarkan pola nama:
+
+```bash
+wget -r -np -nH --cut-dirs=2 -A "1010*" http://example.com/asset/poto/
+```
+
+Penjelasan:
+- `-A "1010*"`: Hanya mendownload file yang diawali dengan `1010`.
+- Opsi lainnya sama seperti yang dijelaskan sebelumnya.
+
+---
+
+### **Menggunakan curl dengan Pola File**
+Jika Anda tahu ekstensi file (misalnya `.jpg` atau `.png`), Anda dapat mendownload file berdasarkan pola nama dengan bantuan **loop** Bash:
+
+```bash
+for i in {1..100}; do
+  curl -O http://example.com/asset/poto/1010${i}.jpg
+done
+```
+
+Penjelasan:
+- `{1..100}`: Angka 1 hingga 100 (sesuaikan sesuai pola yang diinginkan).
+- Ganti `.jpg` dengan ekstensi file yang sesuai.
+
+---
+
+### **Catatan**
+Jika Anda tidak dapat mengakses daftar file atau server tidak mengizinkan indeks direktori:
+1. Pastikan Anda tahu nama lengkap file yang ingin didownload.
+2. Jika menggunakan pola angka seperti `101001`, `101002`, dll., gunakan skrip atau alat otomatis.
+
+Jika server memiliki proteksi atau Anda membutuhkan metode yang lebih spesifik, beri tahu detail tambahan!
