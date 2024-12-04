@@ -34,10 +34,19 @@ Memutus koneksi klien dari access point untuk menangkap handshake.
 #### Sintaks:
 ```bash
 aireplay-ng --deauth <jumlah paket> -a <BSSID> -c <client MAC> <interface>
+
+```
+atau 
+```bash
+aireplay-ng --deauth <jumlah paket> -a <BSSID> <interface>
 ```
 #### Contoh:
 ```bash
-aireplay-ng --deauth 10 -a 00:11:22:33:44:55 -c AA:BB:CC:DD:EE:FF wlan0
+aireplay-ng --deauth 10 -a 00:11:22:33:44:55 -c AA:BB:CC:DD:EE:FF wlan0mon
+```
+atau
+```bash
+aireplay-ng --deauth 10 -a 00:11:22:33:44:55 wlan0mon
 ```
 #### Deskripsi:
 - **--deauth**: Jumlah paket yang dikirim.
