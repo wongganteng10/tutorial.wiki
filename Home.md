@@ -54,3 +54,5 @@
 * [[Panduan Lengkap Menggunakan wget: Unduh File dari Internet dengan Mudah]]
 
 * [[Cara Install Google Chrome di Linux Menggunakan Terminal]]
+
+* [[Wiki: Perintah netsh advfirewall firewall add rule]]
