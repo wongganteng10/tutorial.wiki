@@ -55,4 +55,4 @@
 
 * [[Cara Install Google Chrome di Linux Menggunakan Terminal]]
 
-* [[Wiki: Perintah netsh advfirewall firewall add rule]]
+* [[Wiki: Perintah netsh advfirewall firewall add rule outbound rules]]
