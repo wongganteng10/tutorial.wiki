@@ -58,4 +58,4 @@
 * [[Wiki: Perintah netsh advfirewall firewall add rule outbound rules]]
 * [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 
-1. [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
+**1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
