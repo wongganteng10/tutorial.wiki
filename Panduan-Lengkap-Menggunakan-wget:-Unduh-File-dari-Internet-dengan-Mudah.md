@@ -448,3 +448,34 @@ Jika situsnya sederhana:
 - Sebelum mendownload full local, pastikan Anda memiliki izin, terutama jika situs tersebut memiliki konten berhak cipta atau melarang scraping/mirroring dalam **Terms of Service**.
 
 Jika membutuhkan panduan lebih rinci, beri tahu saya! 😊
+
+
+
+
+***
+
+***
+
+***
+Jika Anda ingin mengunduh semua file dari direktori `https://web.com/assets/foto/20231/`, gunakan perintah berikut:  
+
+```bash
+wget -r -np -nH --cut-dirs=3 -R "index.html*" https://web.com/assets/foto/20231/
+```
+
+### Penjelasan:
+- `-r` : Mengaktifkan mode rekursif untuk mengunduh semua file dalam direktori.
+- `-np` : Mencegah naik ke direktori di atas `20231/`.
+- `-nH` : Menghindari pembuatan folder dengan nama domain (`web.com`).
+- `--cut-dirs=3` : Menghapus tiga level direktori awal (`assets/foto/20231`).
+- `-R "index.html*"` : Menghindari pengunduhan file `index.html` jika ada.
+
+#### Catatan:
+Jika server tidak mengizinkan indeks direktori, perintah di atas tidak akan berfungsi. Dalam kasus tersebut, Anda perlu mengetahui daftar file yang ada di dalam direktori dan mengunduhnya satu per satu. Contohnya:  
+
+```bash
+wget https://web.com/assets/foto/20231/gambar1.jpg
+wget https://web.com/assets/foto/20231/gambar2.png
+```
+
+Silakan dicoba, dan beri tahu jika ada kendala! 🚀
