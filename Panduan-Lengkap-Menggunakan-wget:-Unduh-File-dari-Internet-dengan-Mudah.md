@@ -460,7 +460,7 @@ Jika membutuhkan panduan lebih rinci, beri tahu saya! 😊
 Jika Anda ingin mengunduh semua file dari direktori `https://web.com/assets/foto/20231/`, gunakan perintah berikut:  
 
 ```bash
-wget -r -np -nH --cut-dirs=3 -R "index.html*" https://web.com/assets/foto/20231/
+wget -r -np -nH --cut-dirs=3 -R "index.html*" https://web.com/assets/foto/20231/ --no-check-certificate
 ```
 
 ### Penjelasan:
