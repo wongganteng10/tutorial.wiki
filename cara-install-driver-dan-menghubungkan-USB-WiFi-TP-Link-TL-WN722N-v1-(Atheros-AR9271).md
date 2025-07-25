@@ -71,6 +71,11 @@ sudo ifconfig wlxc4e98408f268 up
 
 Atau: 
 
+```bash
+sudo ip link set wlxc4e98408f268 up
+```
+
+Atau:
 
 ```bash
 sudo ifconfig wlan0 up
