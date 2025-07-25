@@ -1,0 +1,157 @@
+Berikut adalah **cara install driver dan menghubungkan USB WiFi TP-Link TL-WN722N v1 (Atheros AR9271)** di **Ubuntu Server (tanpa GUI)**:
+
+---
+
+## ✅ 1. **Cek versi perangkat TL-WN722N**
+
+Pastikan **v1**, karena hanya v1 yang memakai **chip Atheros AR9271**, dan ini didukung oleh driver `ath9k_htc`.
+
+Jalankan perintah ini:
+
+```bash
+lsusb
+```
+
+Contoh output untuk v1:
+
+```
+Bus 001 Device 002: ID 0cf3:9271 Atheros Communications, Inc. AR9271 802.11n
+```
+
+---
+
+## ✅ 2. **Install driver `ath9k_htc`**
+
+Ubuntu biasanya sudah menyediakan paket drivernya. Jalankan:
+
+```bash
+sudo apt update
+sudo apt install firmware-ath9k-htc wireless-tools
+```
+
+Jika `firmware-ath9k-htc` tidak ditemukan, gunakan:
+
+```bash
+sudo apt install linux-firmware
+```
+
+Pastikan kernel mengenali WiFi:
+
+```bash
+dmesg | grep ath9k
+```
+
+---
+
+## ✅ 3. **Cek interface WiFi**
+
+Jalankan:
+
+```bash
+ip link
+```
+
+Atau:
+
+```bash
+iwconfig
+```
+
+Biasanya WiFi muncul sebagai `wlan0` atau `wlx...`.
+
+---
+
+## ✅ 4. **Scan jaringan WiFi**
+
+```bash
+sudo iwlist wlan0 scan
+```
+
+Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
+
+---
+
+## ✅ 5. **Hubungkan ke WiFi (WPA/WPA2) via `wpa_supplicant`**
+
+### 🔧 Buat file konfigurasi WiFi
+
+```bash
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
+Isi contoh:
+
+```conf
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=ID
+
+network={
+    ssid="NAMA_WIFI"
+    psk="PASSWORD_WIFI"
+}
+```
+
+Simpan dengan `CTRL+O`, lalu `CTRL+X`.
+
+---
+
+## ✅ 6. **Jalankan `wpa_supplicant`**
+
+```bash
+sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
+Penjelasan:
+
+* `-B`: Background
+* `-i wlan0`: Gunakan antarmuka WiFi
+* `-c`: File konfigurasi
+
+---
+
+## ✅ 7. **Minta IP otomatis (DHCP)**
+
+```bash
+sudo dhclient wlan0
+```
+
+---
+
+## ✅ 8. **Tes koneksi**
+
+```bash
+ping -c 3 google.com
+```
+
+---
+
+## ✅ Otomatis saat boot (opsional)
+
+### Edit `/etc/network/interfaces` (Ubuntu Server)
+
+```bash
+sudo nano /etc/network/interfaces
+```
+
+Tambahkan:
+
+```bash
+auto wlan0
+iface wlan0 inet dhcp
+    wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
+---
+
+## ✅ Troubleshooting
+
+| Masalah              | Solusi                                                              |              |
+| -------------------- | ------------------------------------------------------------------- | ------------ |
+| `wlan0` tidak muncul | Coba cabut-colok USB, atau jalankan \`lsmod                         | grep ath9k\` |
+| Tidak terkoneksi     | Pastikan SSID dan PSK benar, cek log: `journalctl -xe` atau `dmesg` |              |
+| Tidak ada IP         | Jalankan `sudo dhclient wlan0` lagi                                 |              |
+
+---
+
+Kalau butuh otomatisasi/skrip atau tampilan interaktif berbasis teks (misalnya pakai `nmtui`), silakan beri tahu!
