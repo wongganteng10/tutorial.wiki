@@ -91,6 +91,13 @@ Atau:
 ```bash
 sudo iwlist wlxc4e98408f268 scan
 ```
+
+Atau:
+
+
+```bash
+sudo iwlist wlxc4e98408f268 scan | grep SSID
+```
 Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
 
 ---
