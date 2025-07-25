@@ -133,6 +133,14 @@ Simpan dengan `CTRL+O`, lalu `CTRL+X`.
 sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
+Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
+
+Atau:
+
+```bash
+sudo wpa_supplicant -B -i wlxc4e98408f268 -c /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
 Penjelasan:
 
 * `-B`: Background
