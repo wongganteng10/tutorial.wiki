@@ -155,6 +155,14 @@ Penjelasan:
 sudo dhclient wlan0
 ```
 
+Atau:
+
+```bash
+sudo dhclient -v wlxc4e98408f268
+```
+
+Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
+
 ---
 
 ## ✅ 9. **Tes koneksi**
