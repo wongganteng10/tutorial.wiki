@@ -127,7 +127,7 @@ Simpan dengan `CTRL+O`, lalu `CTRL+X`.
 
 ---
 
-## ✅ 6. **Jalankan `wpa_supplicant`**
+## ✅ 7. **Jalankan `wpa_supplicant`**
 
 ```bash
 sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
@@ -141,7 +141,7 @@ Penjelasan:
 
 ---
 
-## ✅ 7. **Minta IP otomatis (DHCP)**
+## ✅ 8. **Minta IP otomatis (DHCP)**
 
 ```bash
 sudo dhclient wlan0
@@ -149,7 +149,7 @@ sudo dhclient wlan0
 
 ---
 
-## ✅ 8. **Tes koneksi**
+## ✅ 9. **Tes koneksi**
 
 ```bash
 ping -c 3 google.com
