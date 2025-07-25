@@ -26,7 +26,7 @@ Ubuntu biasanya sudah menyediakan paket drivernya. Jalankan:
 
 ```bash
 sudo apt update
-sudo apt install firmware-ath9k-htc wireless-tools
+sudo apt install firmware-ath9k-htc wireless-tools iw 
 ```
 
 Jika `firmware-ath9k-htc` tidak ditemukan, gunakan:
