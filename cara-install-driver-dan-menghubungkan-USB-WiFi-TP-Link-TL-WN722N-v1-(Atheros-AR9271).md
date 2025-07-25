@@ -61,17 +61,41 @@ Biasanya WiFi muncul sebagai `wlan0` atau `wlx...`.
 
 ---
 
-## ✅ 4. **Scan jaringan WiFi**
+## ✅ 4. **Aktifkan interface WiFi milikmu**
+
+Jalankan:
+
+```bash
+sudo ifconfig wlxc4e98408f268 up
+```
+
+Atau: 
+
+
+```bash
+sudo ifconfig wlan0 up
+```
+Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
+
+---
+
+## ✅ 5. **Scan jaringan WiFi**
 
 ```bash
 sudo iwlist wlan0 scan
 ```
 
+Atau:
+
+
+```bash
+sudo iwlist wlxc4e98408f268 scan
+```
 Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
 
 ---
 
-## ✅ 5. **Hubungkan ke WiFi (WPA/WPA2) via `wpa_supplicant`**
+## ✅ 6. **Hubungkan ke WiFi (WPA/WPA2) via `wpa_supplicant`**
 
 ### 🔧 Buat file konfigurasi WiFi
 
