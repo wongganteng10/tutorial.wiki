@@ -216,3 +216,80 @@ iface wlan0 inet dhcp
 ---
 
 Kalau butuh otomatisasi/skrip atau tampilan interaktif berbasis teks (misalnya pakai `nmtui`), silakan beri tahu!
+
+---
+---
+---
+## ❌ Kalau masih tidak dapat IP:
+
+Ini kemungkinan besar:
+
+* Router kamu **tidak aktifkan DHCP server**
+* Atau kamu sedang konek ke jaringan yang **tidak memberi IP otomatis**
+
+### ✅ Solusi Alternatif: Tetapkan IP statik
+
+1. Edit konfigurasi netplan (jika Ubuntu Server 20.04+):
+
+```bash
+sudo nano /etc/netplan/01-netcfg.yaml
+```
+
+Contoh isi untuk `wlxc4e98408f268`:
+
+```yaml
+network:
+  version: 2
+  renderer: networkd
+  wifis:
+    wlxc4e98408f268:
+      dhcp4: no
+      addresses:
+        - 192.168.1.100/24
+      gateway4: 192.168.1.1
+      nameservers:
+        addresses: [8.8.8.8, 1.1.1.1]
+      access-points:
+        "OO":
+          password: "password_wifi_kamu"
+```
+
+> Ganti:
+>
+> * `192.168.1.100` dengan IP kosong di jaringan kamu
+> * `gateway4` dengan IP router kamu
+> * `"OO"` dan `password` sesuai WiFi kamu
+
+2. Terapkan konfigurasi:
+
+```bash
+sudo netplan apply
+```
+
+3. Cek koneksi:
+
+```bash
+ping -c 3 google.com
+```
+
+---
+
+Kamu bisa pilih salah satu:
+
+* Paksa pakai DHCP (`dhclient`)
+* Atur IP statik via `netplan`
+
+Kalau kamu kasih tahu IP router kamu, saya bisa bantu setelkan IP statik yang cocok.
+
+```yaml
+network:
+  version: 2
+  renderer: networkd
+  wifis:
+    wlxc4e98408f268:
+      dhcp4: yes
+      access-points:
+        "OO":
+          password: "password_wifi_kamu"
+```
+
