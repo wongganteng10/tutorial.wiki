@@ -220,6 +220,69 @@ Kalau butuh otomatisasi/skrip atau tampilan interaktif berbasis teks (misalnya p
 ---
 ---
 ---
+Perintah berikut:
+
+```bash
+sudo wpa_passphrase "ss" "78787878"
+```
+
+digunakan untuk **menghasilkan konfigurasi WPA-PSK** (Pre-Shared Key) untuk SSID (nama WiFi) tertentu dan password yang diberikan, dalam format yang digunakan oleh `wpa_supplicant`.
+
+### Penjelasan:
+
+* `"ss"` = Nama SSID (WiFi)
+* `"78787878"` = Password WiFi
+* `wpa_passphrase` = Perintah untuk menghasilkan blok konfigurasi untuk `wpa_supplicant`
+
+---
+
+### Output Contoh:
+
+Jika kamu jalankan perintah tersebut, maka hasilnya kira-kira seperti ini:
+
+```ini
+network={
+	ssid="ss"
+	#psk="78787878"
+	psk=d6f135e8b3495dc4eafec2a5e28e3b0c0748b70c928cd740f9f2890a308641b0
+}
+```
+
+* Baris `psk=` yang tidak dikomentari adalah hasil enkripsi dari password (`78787878`)
+* Kamu bisa **menyalin blok `network={...}` ini ke file konfigurasi** `/etc/wpa_supplicant/wpa_supplicant.conf`
+
+---
+
+### Contoh Penggunaan:
+
+1. Hasilkan konfigurasi:
+
+   ```bash
+   wpa_passphrase "ss" "78787878" | sudo tee -a /etc/wpa_supplicant/wpa_supplicant.conf
+   ```
+
+2. Jalankan koneksi:
+
+   ```bash
+   sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
+   ```
+
+3. Dapatkan IP:
+
+   ```bash
+   sudo dhclient wlan0
+   ```
+
+> Ganti `wlan0` dengan nama antarmuka WiFi kamu, misalnya `wlxc4e98408f268`
+
+Kalau kamu butuh bantuan lengkap koneksi WiFi di terminal, tinggal beri tahu saja.
+
+
+---
+---
+---
+---
+
 ## ❌ Kalau masih tidak dapat IP:
 
 Ini kemungkinan besar:
