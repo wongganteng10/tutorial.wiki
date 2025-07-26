@@ -220,6 +220,68 @@ Kalau butuh otomatisasi/skrip atau tampilan interaktif berbasis teks (misalnya p
 ---
 ---
 ---
+
+## 🔁 (Opsional) Koneksi Otomatis Saat Boot
+
+### A. Buat skrip:
+
+```bash
+sudo nano /usr/local/bin/wifi-start.sh
+```
+
+Isi:
+
+```bash
+#!/bin/bash
+ip link set wlxc4e98408f268 up
+wpa_supplicant -B -i wlxc4e98408f268 -c /etc/wpa_supplicant/wpa_supplicant.conf
+dhclient wlxc4e98408f268
+```
+
+Beri izin eksekusi:
+
+```bash
+sudo chmod +x /usr/local/bin/wifi-start.sh
+```
+
+---
+
+### B. Buat service systemd:
+
+```bash
+sudo nano /etc/systemd/system/wifi-connect.service
+```
+
+Isi:
+
+```ini
+[Unit]
+Description=Connect to WiFi at boot
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/wifi-start.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Aktifkan:
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable wifi-connect.service
+```
+
+---
+
+📡 **Selesai!** WiFi TL-WN722N v1 kamu akan otomatis tersambung ke jaringan WiFi setiap boot. Jika butuh konfigurasi IP statik, beri tahu saja!
+
+---
+---
+---
 Perintah berikut:
 
 ```bash
