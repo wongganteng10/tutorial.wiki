@@ -170,7 +170,16 @@ Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
 
 ---
 
-## ✅ 9. **Tes koneksi**
+## ✅ 9. **Pastikan WiFi benar-benar sudah tersambung**
+
+```bash
+iw wlxc4e98408f268 link
+```
+
+Ganti `wlan0` dengan nama antarmuka WiFi milikmu jika berbeda.
+
+---
+## ✅ 10. **Tes koneksi**
 
 ```bash
 ping -c 3 google.com
