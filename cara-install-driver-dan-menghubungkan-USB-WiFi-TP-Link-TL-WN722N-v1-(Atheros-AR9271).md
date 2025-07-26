@@ -26,7 +26,7 @@ Ubuntu biasanya sudah menyediakan paket drivernya. Jalankan:
 
 ```bash
 sudo apt update
-sudo apt install net-tools firmware-ath9k-htc wireless-tools iw wpasupplicant isc-dhcp-client
+sudo apt install net-tools firmware-ath9k-htc wireless-tools iw wpasupplicant isc-dhcp-client -y
 ```
 
 Jika `firmware-ath9k-htc` tidak ditemukan, gunakan:
