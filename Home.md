@@ -58,5 +58,7 @@
 * [[Wiki: Perintah netsh advfirewall firewall add rule outbound rules]]
 * [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 * [[cara install driver dan menghubungkan USB WiFi TP-Link TL-WN722N v1 (Atheros AR9271)]]
+* [[cara install Nextcloud di server Ubuntu langkah demi langkah sampai bisa diakses lewat browser]]
 
 **1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
+
