@@ -62,4 +62,5 @@
 * [[mematikan Microsoft Edge secara paksa dan memastikannya tidak berjalan sama sekali (tanpa menghapus/uninstall)]]
 
 **1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
+**2.** [[Untuk mengunduh paket tanpa menginstalnya di sistem berbasis Debian/Ubuntu (menggunakan apt), Anda bisa menggunakan perintah berikut]]
 
