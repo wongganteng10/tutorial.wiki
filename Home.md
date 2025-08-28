@@ -62,6 +62,7 @@
 * [[mematikan Microsoft Edge secara paksa dan memastikannya tidak berjalan sama sekali (tanpa menghapus/uninstall)]]
 * [[Wiki: Mengunduh Paket di Debian/Ubuntu (apt)]]
 * [[Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)]]
+* [[Manajemen GPG Key Repository Kali Linux]]
 
 **1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 
