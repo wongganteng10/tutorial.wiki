@@ -61,8 +61,9 @@
 * [[cara install Nextcloud di server Ubuntu langkah demi langkah sampai bisa diakses lewat browser]]
 * [[mematikan Microsoft Edge secara paksa dan memastikannya tidak berjalan sama sekali (tanpa menghapus/uninstall)]]
 * [[Wiki: Mengunduh Paket di Debian/Ubuntu (apt)]]
+* [[Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)]]
 
 **1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 
 **2.** [[Untuk mengunduh paket tanpa menginstalnya di sistem berbasis Debian/Ubuntu (menggunakan apt), Anda bisa menggunakan perintah berikut]]
-
+**3.** [[Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)]]
