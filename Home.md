@@ -67,4 +67,5 @@
 **1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 
 **2.** [[Untuk mengunduh paket tanpa menginstalnya di sistem berbasis Debian/Ubuntu (menggunakan apt), Anda bisa menggunakan perintah berikut]]
+
 **3.** [[Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)]]
