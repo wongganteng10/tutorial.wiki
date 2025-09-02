@@ -479,3 +479,30 @@ wget https://web.com/assets/foto/20231/gambar2.png
 ```
 
 Silakan dicoba, dan beri tahu jika ada kendala! 🚀
+
+
+***
+
+***
+
+***
+Untuk mendownload semua file dengan ekstensi `.deb` dari sebuah direktori di server web, gunakan perintah `wget` berikut:
+
+```bash
+wget -r -l1 --no-parent -A '*.deb' http://example.com/asset/
+```
+
+-----
+
+### Penjelasan Perintah
+
+Perintah `wget` yang Anda berikan, `wget http://example.com/asset/*.deb`, tidak akan bekerja karena **`wget` tidak mendukung wildcard (seperti `*`) di bagian URL**. Wildcard hanya akan diterjemahkan oleh **shell** lokal, bukan oleh `wget` itu sendiri. Jadi, `wget` akan mencoba mendownload file bernama `*.deb` yang kemungkinan besar tidak ada di server.
+
+Untuk mencapai tujuan Anda, yaitu mendownload semua file `.deb` dari direktori `http://example.com/asset/`, Anda perlu menggunakan beberapa opsi tambahan:
+
+  * **`-r` (recursive)**: Opsi ini memerintahkan `wget` untuk mengikuti tautan dan mendownload secara rekursif. Ini penting karena `wget` perlu "menjelajahi" direktori untuk menemukan semua file yang tersedia.
+  * **`-l1` (level 1)**: Opsi ini membatasi kedalaman rekursi hanya satu tingkat. Ini mencegah `wget` menjelajahi sub-direktori lain yang mungkin tidak relevan.
+  * **`--no-parent`**: Opsi ini memastikan `wget` tidak naik ke direktori induk (misalnya, `http://example.com/`) yang bisa menyebabkan `wget` mendownload seluruh situs web.
+  * **`-A '*.deb'` (accept)**: Opsi ini adalah kunci untuk menyaring file yang didownload. Opsi ini memberi tahu `wget` untuk hanya **menerima** (mendownload) file yang cocok dengan pola `*.deb`.
+
+Dengan kombinasi opsi ini, `wget` akan masuk ke direktori `http://example.com/asset/`, memindai semua tautan, dan hanya mendownload file yang memiliki ekstensi `.deb`. 📦
