@@ -34,6 +34,13 @@ mkdir -p ~/apache2_offline
 cd ~/apache2_offline
 sudo apt-get install --download-only -o Dir::Cache::archives="./" apache2
 ```
+atau
+
+```bash
+mkdir -p ~/apache2_offline
+cd ~/apache2_offline
+sudo apt-get reinstall --download-only -o Dir::Cache::archives="./" apache2 -y
+```
 
 ### **C. Unduh + Semua Dependensi (Manual)**
 Jika opsi `-o Dir::Cache` tidak bekerja, gunakan script berikut:
