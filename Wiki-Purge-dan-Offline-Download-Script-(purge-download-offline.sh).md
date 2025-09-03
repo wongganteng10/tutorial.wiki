@@ -21,6 +21,25 @@ Script **purge-download-offline.sh** dibuat untuk mempermudah proses:
 5. Menyimpan semua file `.deb` ke dalam folder khusus di `~/offline_packages/`.
 
 ---
+## **Script Manual**
+
+```bash
+sudo apt purge --auto-remove airgeddon
+sudo apt autoremove --purge
+sudo rm -rf /usr/share/airgeddon /usr/bin/airgeddon ~/airgeddon
+sudo apt clean && sudo apt autoclean
+
+
+mkdir -p ~/airgeddon_offline
+cd ~/airgeddon_offline
+sudo apt-get install --download-only -o Dir::Cache::archives="./" airgeddon -y
+sudo apt clean && sudo apt autoremove -y && sudo apt autoclean 
+```
+
+
+
+
+---
 
 ## **Lokasi Script**
 
