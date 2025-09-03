@@ -1,7 +1,18 @@
-Mantap 👍 betul banget, error GPG biasanya muncul karena kunci repo lama belum ditambahkan.
-Aku tambahkan ke wiki biar lengkap dari awal 👇
-
+***
+***
+***
+```bash
+sudo cat /etc/os-release
+sudo cp /etc/apt/sources.list /etc/apt/sources.list.backup
+sudo echo "deb [trusted=yes] http://old.kali.org/kali 2022.4 main contrib non-free" > /etc/apt/sources.list
+sudo wget -q -O - https://archive.kali.org/archive-key.asc | sudo apt-key add -
+sudo apt update
+sudo apt upgrade -y
+```
+***
+***
 ---
+
 
 # 📖 Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)
 
