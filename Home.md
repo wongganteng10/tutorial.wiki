@@ -63,6 +63,7 @@
 * [[Wiki: Mengunduh Paket di Debian/Ubuntu (apt)]]
 * [[Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)]]
 * [[Manajemen GPG Key Repository Kali Linux]]
+* [[Panduan Umum Menghapus Aplikasi dan Dependensinya di Kali Linux atau Debian atau Ubuntu]]
 
 **1.** [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 
