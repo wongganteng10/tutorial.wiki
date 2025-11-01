@@ -110,7 +110,7 @@ Berikut contoh **panduan wiki umum** tentang cara **menginstal paket dari reposi
 
 ---
 
-## 🧭 **Instalasi Paket dari Repositori Lokal di Ubuntu**
+# 🧭 **Instalasi Paket dari Repositori Lokal di Ubuntu**
 
 ### 📘 Deskripsi
 
