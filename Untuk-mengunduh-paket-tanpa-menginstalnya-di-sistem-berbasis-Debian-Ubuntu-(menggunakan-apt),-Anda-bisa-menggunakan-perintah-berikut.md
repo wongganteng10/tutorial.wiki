@@ -401,3 +401,204 @@ Dan kamu bisa melakukan instalasi offline tanpa error izin atau file hilang.
 
 Apakah kamu ingin saya buatkan **versi PDF panduan ini** supaya bisa kamu simpan dan cetak untuk referensi offline juga?
 
+---
+---
+---
+Oke 👍 berikut panduan **lengkap dari nol** untuk membuat **repositori offline Ubuntu** dengan **struktur resmi seperti server APT (dists/pool)** di direktori `/srv/repo-offline/`.
+Panduan ini bisa kamu jalankan langkah demi langkah di Ubuntu — hasil akhirnya persis seperti struktur yang kamu tulis.
+
+---
+
+# 🧰 **Panduan Lengkap Membuat Repositori Offline Ubuntu (Struktur Lengkap)**
+
+---
+
+## 🪣 1. Buat Struktur Direktori
+
+Buat folder utama dan subfolder seperti server resmi:
+
+```bash
+sudo mkdir -p /srv/repo-offline/pool/main/a
+sudo mkdir -p /srv/repo-offline/pool/main/b
+sudo mkdir -p /srv/repo-offline/dists/stable/main/binary-amd64
+```
+
+---
+
+## 📦 2. Salin File `.deb` ke Folder `pool`
+
+Masukkan semua file `.deb` ke dalam folder `pool/main/` (boleh di `a` atau `b`, hanya untuk pengelompokan).
+
+Contoh:
+
+```bash
+sudo cp /path/ke/file/*.deb /srv/repo-offline/pool/main/a/
+```
+
+---
+
+## 🧮 3. Instal Alat Pendukung
+
+Pastikan kamu punya `dpkg-dev` dan `apt-utils`:
+
+```bash
+sudo apt install dpkg-dev apt-utils
+```
+
+---
+
+## 🧱 4. Buat File `Packages.gz`
+
+Masuk ke direktori utama repo:
+
+```bash
+cd /srv/repo-offline
+```
+
+Lalu jalankan:
+
+```bash
+sudo dpkg-scanpackages pool/main /dev/null | gzip -9c > dists/stable/main/binary-amd64/Packages.gz
+```
+
+Verifikasi hasil:
+
+```bash
+ls /srv/repo-offline/dists/stable/main/binary-amd64/
+```
+
+Harus muncul:
+
+```
+Packages.gz
+```
+
+---
+
+## 🗂️ 5. Buat File `Release`
+
+Masuk ke folder `dists/stable`:
+
+```bash
+cd /srv/repo-offline/dists/stable
+```
+
+Buat file `Release` menggunakan `apt-ftparchive`:
+
+```bash
+sudo apt-ftparchive release . > Release
+```
+
+Cek hasil:
+
+```bash
+cat Release
+```
+
+Harus ada informasi seperti:
+
+```
+Archive: stable
+Component: main
+Architecture: amd64
+```
+
+---
+
+## 🧩 6. Tambahkan ke Sumber APT
+
+Buat file repo lokal:
+
+```bash
+sudo nano /etc/apt/sources.list.d/local-repo.list
+```
+
+Isi dengan baris:
+
+```
+deb [trusted=yes] file:/srv/repo-offline stable main
+```
+
+Simpan (Ctrl+O → Enter → Ctrl+X).
+
+---
+
+## 🔐 7. Atur Izin Akses
+
+Pastikan folder dapat diakses APT:
+
+```bash
+sudo chown -R root:root /srv/repo-offline
+sudo chmod -R 755 /srv/repo-offline
+sudo setfacl -R -m u:_apt:rx /srv/repo-offline
+```
+
+---
+
+## 🔁 8. Perbarui Daftar Paket
+
+```bash
+sudo apt clean
+sudo apt update
+```
+
+Jika konfigurasi benar, hasilnya akan seperti ini:
+
+```
+Get:1 file:/srv/repo-offline stable InRelease
+Get:2 file:/srv/repo-offline stable/main amd64 Packages
+Reading package lists... Done
+```
+
+---
+
+## 💿 9. Instal Paket Secara Offline
+
+Sekarang kamu bisa menginstal dari repo offline:
+
+```bash
+sudo apt install nama-paket
+```
+
+APT akan mengambil paket dari `/srv/repo-offline/pool/main/...`
+
+---
+
+## 🔄 10. Perbarui Jika Ada Paket Baru
+
+Setiap kali kamu menambah atau menghapus `.deb`, jalankan ulang:
+
+```bash
+cd /srv/repo-offline
+sudo dpkg-scanpackages pool/main /dev/null | gzip -9c > dists/stable/main/binary-amd64/Packages.gz
+sudo apt-ftparchive release dists/stable > dists/stable/Release
+sudo apt update
+```
+
+---
+
+## ✅ **Struktur Akhir**
+
+Setelah semua selesai, struktur repositori kamu akan seperti ini:
+
+```
+/srv/repo-offline/
+├── pool/
+│   ├── main/
+│   │   ├── a/
+│   │   │   ├── paket1.deb
+│   │   │   ├── paket2.deb
+│   │   └── b/
+│   │       ├── paket3.deb
+├── dists/
+│   └── stable/
+│       └── main/
+│           └── binary-amd64/
+│               ├── Packages.gz
+│       ├── Release
+```
+
+---
+
+Apakah kamu ingin saya buatkan **skrip otomatis (bash script)** agar semua langkah ini tinggal dijalankan dengan satu perintah seperti `sudo bash make-offline-repo.sh`?
+(Skrip ini akan otomatis membuat folder, scan paket, dan generate file `Release`.)
