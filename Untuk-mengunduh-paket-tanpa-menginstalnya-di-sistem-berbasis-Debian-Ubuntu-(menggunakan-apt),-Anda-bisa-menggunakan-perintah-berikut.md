@@ -520,7 +520,12 @@ deb [trusted=yes] file:/srv/repo-offline stable main
 ```
 
 Simpan (Ctrl+O → Enter → Ctrl+X).
-
+---
+atau 
+```
+cd /srv/repo-offline
+echo "deb [trusted=yes] file:$(pwd) ./" | sudo tee /etc/apt/sources.list.d/localrepo.list
+```
 ---
 
 ## 🔐 7. Atur Izin Akses
