@@ -524,7 +524,7 @@ Simpan (Ctrl+O → Enter → Ctrl+X).
 atau 
 ```
 cd /srv/repo-offline
-echo "deb [trusted=yes] file:$(pwd) ./" | sudo tee /etc/apt/sources.list.d/localrepo.list
+echo "deb [trusted=yes] file:$(pwd) ./" | sudo tee /etc/apt/sources.list.d/local-repo.list
 ```
 ---
 
