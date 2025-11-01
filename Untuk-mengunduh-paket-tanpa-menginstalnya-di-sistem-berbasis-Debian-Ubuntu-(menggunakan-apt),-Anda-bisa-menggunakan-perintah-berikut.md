@@ -219,3 +219,185 @@ sudo apt update
 ---
 
 Apakah kamu ingin saya buatkan versi **markdown (.md)** atau **HTML wiki page**-nya biar bisa langsung kamu jadikan dokumentasi lokal di server?
+
+---
+---
+---
+Baik 👍 berikut panduan **lengkap (seperti wiki)** untuk membuat, mengatur, dan menggunakan **repositori offline APT di Ubuntu**, agar kamu bisa melakukan `apt install` tanpa koneksi internet.
+Semua langkah ini akan berjalan **tanpa error `Permission denied`** seperti yang kamu alami tadi.
+
+---
+
+# 🧰 **Panduan Lengkap: Membuat Repositori Offline APT di Ubuntu**
+
+## 📖 1. Tujuan
+
+Repositori offline digunakan untuk menginstal paket `.deb` di sistem Ubuntu tanpa koneksi internet.
+Kamu akan membuat direktori khusus yang berisi semua file `.deb`, lalu mengonfigurasinya agar dikenali oleh `apt`.
+
+---
+
+## 📦 2. Persiapan Folder
+
+Buat folder untuk repositori lokal.
+📍Disarankan di `/srv/` agar dapat diakses sistem (bukan di `/home/`).
+
+```bash
+sudo mkdir -p /srv/repo-offline
+```
+
+Salin semua file `.deb` kamu ke folder tersebut:
+
+```bash
+sudo cp /path/ke/semua-deb/*.deb /srv/repo-offline/
+```
+
+---
+
+## 🧮 3. Buat Daftar Paket (Packages.gz)
+
+Untuk memberi tahu `apt` isi dari repo tersebut, kita perlu membuat file `Packages.gz`.
+
+```bash
+cd /srv/repo-offline
+sudo apt install dpkg-dev  # jika belum ada
+sudo dpkg-scanpackages . /dev/null | gzip -9c > Packages.gz
+```
+
+Pastikan berhasil:
+
+```bash
+ls /srv/repo-offline
+```
+
+Harus muncul file `Packages.gz`.
+
+---
+
+## 🗂️ 4. Tambahkan Repositori ke Sistem
+
+Buat file baru di direktori sumber APT:
+
+```bash
+sudo nano /etc/apt/sources.list.d/local-repo.list
+```
+
+Isi dengan baris berikut:
+
+```
+deb [trusted=yes] file:/srv/repo-offline ./
+```
+
+Simpan (Ctrl+O, Enter, Ctrl+X).
+
+---
+
+## 🔐 5. Atur Izin Folder
+
+Pastikan sistem (terutama user `_apt`) bisa membaca folder tersebut:
+
+```bash
+sudo chown -R root:root /srv/repo-offline
+sudo chmod -R 755 /srv/repo-offline
+```
+
+---
+
+## 🔁 6. Perbarui Daftar Paket
+
+Sekarang jalankan:
+
+```bash
+sudo apt clean
+sudo apt update
+```
+
+Jika semua benar, kamu akan melihat pesan seperti:
+
+```
+Get:1 file:/srv/repo-offline ./ Packages
+Reading package lists... Done
+Building dependency tree... Done
+```
+
+---
+
+## 💿 7. Gunakan Repositori Offline
+
+Sekarang kamu bisa menginstal paket dari repo itu:
+
+```bash
+sudo apt install nama-paket
+```
+
+`apt` akan mencari di `/srv/repo-offline` tanpa butuh internet.
+
+---
+
+## ⚙️ 8. (Opsional) Buat Struktur Mirror Seperti Server Resmi
+
+Jika kamu ingin struktur lebih rapi:
+
+```bash
+/srv/repo-offline/
+├── pool/
+│   ├── main/
+│   │   ├── a/
+│   │   └── b/
+├── dists/
+│   └── stable/
+│       └── main/
+│           └── binary-amd64/
+│               └── Packages.gz
+```
+
+Namun untuk keperluan pelatihan/offline sederhana, struktur datar (semua file `.deb` di satu folder) sudah cukup.
+
+---
+
+## 🧹 9. Memperbarui Repo Jika Ada Paket Baru
+
+Setiap kali kamu menambahkan `.deb` baru ke folder:
+
+```bash
+cd /srv/repo-offline
+sudo dpkg-scanpackages . /dev/null | gzip -9c > Packages.gz
+sudo apt update
+```
+
+---
+
+## 🚫 10. Jika Masih Ingin Menyimpan Repo di /home/
+
+Kalau kamu tetap ingin menyimpannya di `/home/ubuntu/apache2_offline`, tambahkan izin khusus:
+
+```bash
+sudo setfacl -m u:_apt:rx /home/ubuntu
+sudo setfacl -R -m u:_apt:rx /home/ubuntu/apache2_offline
+```
+
+Namun **cara paling aman tetap memindahkan ke `/srv/`** seperti langkah 2.
+
+---
+
+## ✅ Hasil Akhir
+
+Jika kamu jalankan:
+
+```bash
+sudo apt update
+```
+
+Maka hasil yang benar akan seperti ini:
+
+```
+Get:1 file:/srv/repo-offline ./ Packages
+Reading package lists... Done
+```
+
+Dan kamu bisa melakukan instalasi offline tanpa error izin atau file hilang.
+
+---
+
+Apakah kamu ingin saya buatkan **versi PDF panduan ini** supaya bisa kamu simpan dan cetak untuk referensi offline juga?
+
