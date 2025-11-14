@@ -76,4 +76,4 @@
 
 **3.** [[Wiki: Menggunakan Repository Kali Linux 2022.4 (old.kali.org)]]
 
-**4.** [[Wiki: Install airgeddon]]
+**4.** [[Wiki: Install airgeddon deb 11.31]]
