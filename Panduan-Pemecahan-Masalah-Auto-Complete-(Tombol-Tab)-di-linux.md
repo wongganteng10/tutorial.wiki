@@ -4,7 +4,7 @@
 sudo apt update
 sudo apt install bash-completion
 
-# source ~/.bashrc
+source ~/.bashrc
 # atau
 . ~/.bashrc
 ```
