@@ -54,6 +54,8 @@ git config --global credential.https://github.com.useHttpPath true
 
 [Video : Cara mengatasi Permission Denied ketika push repo lokal ke akun github yg berbeda](https://www.youtube.com/watch?v=HSc2FNiel7I)
 
+[Video : Cara mengatasi Permission Denied ketika push repo lokal ke akun github yg berbeda](https://youtu.be/HSc2FNiel7I?si=yixHqPpBrJVHQtKX)
+
 ***
 ***
 ***
