@@ -36,6 +36,7 @@
 * [[Menonaktifkan Mode TCP/IP di Perangkat Android Menggunakan ADB]]
 * [[Cara Menghapus Remote Git dan Konfigurasi Global Git]]
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
+* [[Cara mengatasi Permission Denied ketika push repo lokal ke akun github yg berbeda]]
 * [[Cara Mengunduh dan Menginstal Perangkat Lunak di Linux Secara Offline]]
 * [[Menggunakan Hostname dengan Alamat IP Dinamis Tanpa ddclient]]
 * [[Panduan Membuat Wordlist Password Sendiri untuk Menguji Keamanan Login Server]]
@@ -48,13 +49,9 @@
 * [[Memecahkan File .cap dan Menampilkan Password Per Huruf Menggunakan Aircrack-ng]]
 * [[Perintah Macchanger linux]]
 * [[Untuk menghubungkan TP‐Link TL‐WR722N ke server Ubuntu]]
-
 * [[Mengubah dan Mengembalikan MAC Address pada Linux]]
-
 * [[Panduan Lengkap Menggunakan wget: Unduh File dari Internet dengan Mudah]]
-
 * [[Cara Install Google Chrome di Linux Menggunakan Terminal]]
-
 * [[Wiki: Perintah netsh advfirewall firewall add rule outbound rules]]
 * [[Cara Mengatasi kunci GPG repositori Kali Linux telah kedaluwarsa]]
 * [[cara install driver dan menghubungkan USB WiFi TP-Link TL-WN722N v1 (Atheros AR9271)]]
