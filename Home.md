@@ -48,6 +48,10 @@
 * [[Perintah (git branch) digunakan untuk mengelola branch (cabang) dalam repositori Git]]
 * [[perintah (git add) beserta deskripsinya]]
 * [[perintah (git checkout) beserta deskripsinya]]
+* [[perintah (git am) beserta deskripsinya]]
+* [[perintah (git am) beserta deskripsinya]]
+* [[perintah (git am) beserta deskripsinya]]
+
 ***
 
 
