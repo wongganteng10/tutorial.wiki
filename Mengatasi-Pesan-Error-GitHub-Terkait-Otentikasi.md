@@ -20,7 +20,7 @@ Pesan error yang muncul menunjukkan bahwa GitHub telah menghapus dukungan untuk 
 
    Ketika kamu melakukan push dan diminta untuk memasukkan username dan password, masukkan:
 
-   - **Username:** nama pengguna GitHub kamu (misalnya, `wongganteng10`).
+   - **Username:** nama pengguna GitHub kamu (misalnya, `NamaAkun10`).
    - **Password:** gunakan **Personal Access Token** yang baru saja kamu buat sebagai password.
 
 ### Pilihan 2: Menggunakan SSH
@@ -32,7 +32,7 @@ Jika kamu lebih suka menggunakan SSH daripada HTTPS, kamu bisa mengikuti langkah
    Jika kamu belum memiliki SSH key, buat SSH key baru dengan perintah berikut:
 
    ```bash
-   ssh-keygen -t rsa -b 4096 -C "wongganteng732@gmail.com"
+   ssh-keygen -t rsa -b 4096 -C "NamaAkun732@gmail.com"
    ```
 
    Tekan `Enter` untuk menggunakan lokasi default dan masukkan passphrase jika diinginkan.
@@ -69,7 +69,7 @@ Jika kamu lebih suka menggunakan SSH daripada HTTPS, kamu bisa mengikuti langkah
    Ubah URL remote repository agar menggunakan SSH alih-alih HTTPS:
 
    ```bash
-   git remote set-url origin git@github.com:wongganteng10/nama-repository.git
+   git remote set-url origin git@github.com:NamaAkun10/nama-repository.git
    ```
 
 5. **Push ke Remote:**
@@ -116,7 +116,7 @@ Jika ada file seperti `id_rsa` dan `id_rsa.pub`, berarti kamu sudah memiliki SSH
 Jika belum punya, buat SSH key dengan menjalankan perintah ini:
 
 ```bash
-ssh-keygen -t rsa -b 4096 -C "wongganteng732@gmail.com"
+ssh-keygen -t rsa -b 4096 -C "NamaAkun732@gmail.com"
 ```
 
 Tekan `Enter` untuk menyimpan file di lokasi default (`~/.ssh/id_rsa`).
@@ -157,7 +157,7 @@ ssh -T git@github.com
 Jika semuanya berfungsi, akan muncul pesan seperti:
 
 ```plaintext
-Hi wongganteng10! You've successfully authenticated, but GitHub does not provide shell access.
+Hi NamaAkun10! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
 ## 3. Perbaiki URL Remote
@@ -173,7 +173,7 @@ git remote -v
 Jika masih menggunakan HTTPS, ubah ke SSH dengan perintah berikut:
 
 ```bash
-git remote set-url origin git@github.com:wongganteng10/nama-repository.git
+git remote set-url origin git@github.com:NamaAkun10/nama-repository.git
 ```
 
 ## 4. Push Ulang
