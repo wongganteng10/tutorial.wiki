@@ -49,8 +49,21 @@
 * [[perintah (git add) beserta deskripsinya]]
 * [[perintah (git checkout) beserta deskripsinya]]
 * [[perintah (git am) beserta deskripsinya]]
-* [[perintah (git am) beserta deskripsinya]]
-* [[perintah (git am) beserta deskripsinya]]
+* [[perintah (git apply) beserta deskripsinya]]
+* [[perintah (git archive) beserta deskripsinya]]
+* [[perintah (git bisect) beserta deskripsinya]]
+* [[perintah (git blame) beserta deskripsinya]]
+* [[perintah (git bundle) beserta deskripsinya]]
+* [[perintah (git cherry) beserta deskripsinya]]
+* [[perintah (git cherry-pick) beserta deskripsinya]]
+* [[perintah (git citool) beserta deskripsinya]]
+* [[perintah (git clean) beserta deskripsinya]]
+* [[perintah (git clone) beserta deskripsinya]]
+* [[perintah (git commit) beserta deskripsinya]]
+* [[perintah (git config) beserta deskripsinya]]
+* [[perintah (git describe) beserta deskripsinya]]
+* [[perintah (git diff) beserta deskripsinya]]
+* [[perintah (git difftool) beserta deskripsinya]]
 
 ***
 
