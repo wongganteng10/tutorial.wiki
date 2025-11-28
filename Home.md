@@ -34,9 +34,16 @@
 * [[Memperbarui Paket di Linux Menggunakan sudo apt install --only-upgrade]]
 * [[Skrip Upgrade Paket APT]]
 * [[Menonaktifkan Mode TCP/IP di Perangkat Android Menggunakan ADB]]
+
+***
+### Tutorial github 
+* [[Cara Push ke github dengan Perintah Git untuk Pemula]]
 * [[Cara Menghapus Remote Git dan Konfigurasi Global Git]]
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
 * [[Cara mengatasi Permission Denied ketika push repo lokal ke akun github yg berbeda]]
+
+***
+
 * [[Cara Mengunduh dan Menginstal Perangkat Lunak di Linux Secara Offline]]
 * [[Menggunakan Hostname dengan Alamat IP Dinamis Tanpa ddclient]]
 * [[Panduan Membuat Wordlist Password Sendiri untuk Menguji Keamanan Login Server]]
