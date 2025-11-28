@@ -35,16 +35,23 @@
 * [[Skrip Upgrade Paket APT]]
 * [[Menonaktifkan Mode TCP/IP di Perangkat Android Menggunakan ADB]]
 
+
+
+
 ***
 ### Tutorial github 
 * [[Cara Push ke github dengan Perintah Git untuk Pemula]]
 * [[Cara Menghapus Remote Git dan Konfigurasi Global Git]]
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
 * [[Cara mengatasi Permission Denied ketika push repo lokal ke akun github yg berbeda]]
-* [[Perintah dasar git rm digunakan untuk menghapus file dari direktori kerja dan indeks (staging area) Git.]]
+* [[Perintah dasar (git rm) digunakan untuk menghapus file dari direktori kerja dan indeks (staging area) Git.]]
 * [[Perintah (git branch) digunakan untuk mengelola branch (cabang) dalam repositori Git]]
 * [[perintah (git add) beserta deskripsinya]]
 ***
+
+
+
+
 
 * [[Cara Mengunduh dan Menginstal Perangkat Lunak di Linux Secara Offline]]
 * [[Menggunakan Hostname dengan Alamat IP Dinamis Tanpa ddclient]]
