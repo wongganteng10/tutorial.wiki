@@ -1,5 +1,15 @@
 [Panduan Pemecahan Masalah Auto Complete (Tombol Tab) di linux](https://github.com/wongganteng10/tutorial/blob/494ae139fac9020b5e46f7e196903db833f87c40/tutorial/Panduan%20Pemecahan%20Masalah%20Auto%20Complete%20(Tombol%20Tab)%20di%20linux.md)
 
+```bash
+sudo apt update
+sudo apt install bash-completion
+
+# source ~/.bashrc
+# atau
+. ~/.bashrc
+```
+
+
 Tentu, saya akan mengubah teks yang Anda berikan menjadi format file **README.md** yang terstruktur dengan baik.
 
 -----
