@@ -42,7 +42,7 @@
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
 * [[Cara mengatasi Permission Denied ketika push repo lokal ke akun github yg berbeda]]
 * [[Perintah dasar git rm digunakan untuk menghapus file dari direktori kerja dan indeks (staging area) Git.]]
-* [[Perintah git branch digunakan untuk mengelola branch (cabang) dalam repositori Git]]
+* [[Perintah (git branch) digunakan untuk mengelola branch (cabang) dalam repositori Git]]
 * [[perintah (git add) beserta deskripsinya]]
 ***
 
