@@ -65,6 +65,7 @@
 * [[Manajemen GPG Key Repository Kali Linux]]
 * [[Panduan Umum Menghapus Aplikasi dan Dependensinya di Kali Linux atau Debian atau Ubuntu]]
 * [[Wiki Purge dan Offline Download Script (purge-download-offline.sh)]]
+* [[Panduan Pemecahan Masalah Auto-Complete (Tombol Tab) di linux]]
 
 
 ***
