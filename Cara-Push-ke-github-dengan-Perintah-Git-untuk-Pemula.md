@@ -16,9 +16,6 @@ git status
 git add .
 git commit -m "catat perubahan"
 
-# Melihat Status
-git status
-
 # 5. Penggantian Nama Branch
 # Ganti Nama Branch (Opsional, tapi Direkomendasikan)
 git branch -M main
