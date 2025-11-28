@@ -47,6 +47,7 @@
 * [[Perintah dasar (git rm) digunakan untuk menghapus file dari direktori kerja dan indeks (staging area) Git.]]
 * [[Perintah (git branch) digunakan untuk mengelola branch (cabang) dalam repositori Git]]
 * [[perintah (git add) beserta deskripsinya]]
+* [[perintah (git checkout) beserta deskripsinya]]
 ***
 
 
