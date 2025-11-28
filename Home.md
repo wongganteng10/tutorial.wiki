@@ -66,6 +66,7 @@
 * [[Panduan Umum Menghapus Aplikasi dan Dependensinya di Kali Linux atau Debian atau Ubuntu]]
 * [[Wiki Purge dan Offline Download Script (purge-download-offline.sh)]]
 * [[Panduan Pemecahan Masalah Auto-Complete (Tombol Tab) di linux]]
+* [[menginstal-driver-TP-Link-TL-WN722N-versi-1-(chipset-Atheros-AR9271)]]
 
 
 ***
