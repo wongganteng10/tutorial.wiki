@@ -64,6 +64,13 @@
 * [[perintah (git describe) beserta deskripsinya]]
 * [[perintah (git diff) beserta deskripsinya]]
 * [[perintah (git difftool) beserta deskripsinya]]
+* [[perintah (git fetch) beserta deskripsinya]]
+* [[perintah (git format-patch) beserta deskripsinya]]
+* [[perintah (git fsck) beserta deskripsinya]]
+* [[perintah (git gc) beserta deskripsinya]]
+* [[perintah (git gitk) beserta deskripsinya]]
+* [[perintah (git grep) beserta deskripsinya]]
+* [[perintah (git gui) beserta deskripsinya]]
 
 ***
 
