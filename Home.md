@@ -40,6 +40,7 @@
 
 ***
 ### Tutorial github 
+* [[Perintah Bawaan Github]]
 * [[Cara Push ke github dengan Perintah Git untuk Pemula]]
 * [[Cara Menghapus Remote Git dan Konfigurasi Global Git]]
 * [[Mengatasi Pesan Error GitHub Terkait Otentikasi]]
