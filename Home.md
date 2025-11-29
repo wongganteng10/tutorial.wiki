@@ -86,9 +86,30 @@
 * [[perintah (git range-diff) beserta deskripsinya]]
 
 
-* [[perintah (git gui) beserta deskripsinya]]
-* [[perintah (git gui) beserta deskripsinya]]
-* [[perintah (git gui) beserta deskripsinya]]
+* [[perintah (git rebase) beserta deskripsinya]]
+* [[perintah (git reflog) beserta deskripsinya]]
+* [[perintah (git remote) beserta deskripsinya]]
+* [[perintah (git repack) beserta deskripsinya]]
+* [[perintah (git replace) beserta deskripsinya]]
+* [[perintah (git request-pull) beserta deskripsinya]]
+* [[perintah (git reset) beserta deskripsinya]]
+* [[perintah (git restore) beserta deskripsinya]]
+* [[perintah (git revert) beserta deskripsinya]]
+* [[perintah (git scalar) beserta deskripsinya]]
+* [[perintah (git send-email) beserta deskripsinya]]
+* [[perintah (git shortlog) beserta deskripsinya]]
+* [[perintah (git show) beserta deskripsinya]]
+* [[perintah (git show-branch) beserta deskripsinya]]
+* [[perintah (git sparse-checkout) beserta deskripsinya]]
+* [[perintah (git stage) beserta deskripsinya]]
+* [[perintah (git stash) beserta deskripsinya]]
+* [[perintah (git status) beserta deskripsinya]]
+* [[perintah (git submodule) beserta deskripsinya]]
+* [[perintah (git switch) beserta deskripsinya]]
+* [[perintah (git tag) beserta deskripsinya]]
+* [[perintah (git whatchanged) beserta deskripsinya]]
+* [[perintah (git worktree) beserta deskripsinya]]
+
 
 ***
 
