@@ -84,8 +84,6 @@
 * [[perintah (git pull) beserta deskripsinya]]
 * [[perintah (git push) beserta deskripsinya]]
 * [[perintah (git range-diff) beserta deskripsinya]]
-
-
 * [[perintah (git rebase) beserta deskripsinya]]
 * [[perintah (git reflog) beserta deskripsinya]]
 * [[perintah (git remote) beserta deskripsinya]]
