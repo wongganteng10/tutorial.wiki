@@ -71,6 +71,24 @@
 * [[perintah (git gitk) beserta deskripsinya]]
 * [[perintah (git grep) beserta deskripsinya]]
 * [[perintah (git gui) beserta deskripsinya]]
+* [[perintah (git init) beserta deskripsinya]]
+* [[perintah (git instaweb) beserta deskripsinya]]
+* [[perintah (git log) beserta deskripsinya]]
+* [[perintah (git maintenance) beserta deskripsinya]]
+* [[perintah (git merge) beserta deskripsinya]]
+* [[perintah (git mergetool) beserta deskripsinya]]
+* [[perintah (git mv) beserta deskripsinya]]
+* [[perintah (git notes) beserta deskripsinya]]
+* [[perintah (git prune) beserta deskripsinya]]
+* [[perintah (git pull) beserta deskripsinya]]
+* [[perintah (git push) beserta deskripsinya]]
+* [[perintah (git range-diff) beserta deskripsinya]]
+
+
+* [[perintah (git gui) beserta deskripsinya]]
+* [[perintah (git gui) beserta deskripsinya]]
+* [[perintah (git gui) beserta deskripsinya]]
+* [[perintah (git gui) beserta deskripsinya]]
 
 ***
 
