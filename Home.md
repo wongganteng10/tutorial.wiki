@@ -106,6 +106,7 @@
 * [[perintah (git submodule) beserta deskripsinya]]
 * [[perintah (git switch) beserta deskripsinya]]
 * [[perintah (git tag) beserta deskripsinya]]
+* [[cara membuat tag github lewat terminal]]
 * [[perintah (git whatchanged) beserta deskripsinya]]
 * [[perintah (git worktree) beserta deskripsinya]]
 
