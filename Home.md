@@ -143,7 +143,7 @@
 * [[Wiki Purge dan Offline Download Script (purge-download-offline.sh)]]
 * [[Panduan Pemecahan Masalah Auto-Complete (Tombol Tab) di linux]]
 * [[menginstal-driver-TP-Link-TL-WN722N-versi-1-(chipset-Atheros-AR9271)]]
-* [cara mengganti nama wlxc menjadi wlan0 di ubuntu](https://github.com/wongganteng10/tutorial/wiki/menginstal-driver-TP-Link-TL-WN722N-versi-1-%28chipset-Atheros-AR9271%29#opsi-1--ubah-ke-nama-lama-wlan0)
+* [cara mengganti nama wlx... menjadi wlan0 di ubuntu](https://github.com/wongganteng10/tutorial/wiki/menginstal-driver-TP-Link-TL-WN722N-versi-1-%28chipset-Atheros-AR9271%29#opsi-1--ubah-ke-nama-lama-wlan0)
 
 ***
 ***
