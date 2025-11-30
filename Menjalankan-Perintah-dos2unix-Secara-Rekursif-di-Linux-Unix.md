@@ -52,6 +52,23 @@ Jika Anda hanya ingin mengonversi file dengan ekstensi tertentu (misalnya, hanya
 ```bash
 find . -type f -name "*.sh" -exec dos2unix {} \;
 ```
+-----
+
+## ✨ Tips Tambahan: Konversi File Spesifik
+
+Untuk mengonversi file dengan ekstensi tertentu, Anda bisa membatasi pencarian `find` menggunakan operator **`-o` (OR)**.
+
+**Contoh 1: Konversi berbagai jenis file sekaligus menggunakan `xargs` (Lebih cepat untuk banyak file)**
+
+```bash
+find . -type f \( -name "*.sh" -o -name "*.html" -o -name "*.htm" -o -name "*.css" -o -name "*.js" \) -print0 | xargs -0 dos2unix
+```
+
+**Contoh 2: Konversi berbagai jenis file sekaligus menggunakan `-exec` (Sangat kompatibel)**
+
+```bash
+find . -type f \( -name "*.sh" -o -name "*.html" -o -name "*.htm" -o -name "*.css" -o -name "*.js" \) -exec dos2unix {} \;
+```
 
 ### Lewati Direktori Tersembunyi
 
