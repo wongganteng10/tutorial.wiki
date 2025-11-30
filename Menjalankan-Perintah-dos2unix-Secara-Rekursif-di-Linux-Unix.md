@@ -1,6 +1,6 @@
 Tentu, berikut adalah isi file Markdown (`file.md`) yang berisi panduan Anda:
 
-````markdown
+
 # 💻 Menjalankan Perintah `dos2unix` Secara Rekursif di Linux/Unix
 
 Untuk menjalankan perintah `dos2unix` secara **rekursif** (pada semua file di dalam direktori saat ini dan subdirektori di dalamnya), Anda dapat menggunakan beberapa metode. Metode yang paling umum melibatkan penggunaan perintah `find` atau `xargs`, atau menggunakan opsi rekursif bawaan jika tersedia.
@@ -13,7 +13,7 @@ Ini adalah metode yang kuat dan fleksibel, berfungsi dengan baik di hampir semua
 
 ```bash
 find . -type f -exec dos2unix {} \;
-````
+```
 
   * **`.`**: Menunjukkan **direktori saat ini**. Anda bisa menggantinya dengan jalur lain, misalnya `/path/ke/folder_anda`.
   * **`-type f`**: Memastikan perintah hanya berlaku untuk **file** dan mengabaikan direktori.
@@ -59,9 +59,4 @@ Untuk menghindari konversi file di direktori tersembunyi seperti `.git`, Anda da
 
 ```bash
 find . -not \( -path "./.git" -type d -prune \) -type f -print0 | xargs -0 dos2unix
-```
-
-```
-
-Apakah Anda ingin saya memberikan contoh penggunaan salah satu metode ini pada skenario file tertentu?
 ```
