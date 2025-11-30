@@ -49,9 +49,11 @@ Opsi-opsi ini mengubah tata letak dan detail *output* agar lebih mudah dibaca at
 1.  **Lihat riwayat dalam format grafik yang rapi:**
 
     ```bash
-    git log --oneline --graph --decorate
+    git log --all --oneline --graph --decorate
     ```
-
+    ```bash
+    alias grap="git log --all --graph  --decorate --oneline"
+    ```
 2.  **Cari semua *commit* yang memengaruhi file `index.js`:**
 
     ```bash
