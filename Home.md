@@ -146,6 +146,8 @@
 * [[menginstal-driver-TP-Link-TL-WN722N-versi-1-(chipset-Atheros-AR9271)]]
 * [cara mengganti nama wlx... menjadi wlan0 di ubuntu](https://github.com/wongganteng10/tutorial/wiki/menginstal-driver-TP-Link-TL-WN722N-versi-1-%28chipset-Atheros-AR9271%29#opsi-1--ubah-ke-nama-lama-wlan0)
 
+* [[Panduan Streaming Video Menggunakan yt-dlp (Tanpa Download Penuh)]]
+
 ***
 ***
 
