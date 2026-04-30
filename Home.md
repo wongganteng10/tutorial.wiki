@@ -34,7 +34,7 @@
 * [[Memperbarui Paket di Linux Menggunakan sudo apt install --only-upgrade]]
 * [[Skrip Upgrade Paket APT]]
 * [[Menonaktifkan Mode TCP/IP di Perangkat Android Menggunakan ADB]]
-
+* [[Blok Akses Internet Aplikasi via CMD (Windows Firewall)]]
 
 
 
